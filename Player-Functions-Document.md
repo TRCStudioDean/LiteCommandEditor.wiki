@@ -2,6 +2,7 @@
 This is some player instance functions based on the BukkitAPI, written based on **BukkitAPI/Minecraft 1.16.5**, so some properties may not be effective (this feature will continue to be expanded and optimized in the future)
 Here's a brief explanation: This type of function is abbreviated as **preset function**, which only provides preset packaging for some original functions in the Bukkit API. It can specify the effective player and may include more detailed parameter settings. 
 Some preset functions have specialized presets in the command executor settings, such as sending messages, executing commands, etc.
+
 **Basic Format**: `[PlayerName]:[FunctionName]:[Options]...`
 
 ### Supplementary explanation
