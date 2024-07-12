@@ -85,7 +85,6 @@ In addition to the main function of "custom commands", plugin also include other
 - Debug mode (Track and record the running status of custom command functions, and provide feedback to the operator)
 - Hot load and unload custom command configuration files
 - Item Collection (Serialize and save the item in hand to the configuration file for easy use of NBT and other data of the item in the custom command configuration file)
-- Support Folia
 - *And more...*
 ---
 
