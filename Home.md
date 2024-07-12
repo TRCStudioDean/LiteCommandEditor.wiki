@@ -50,7 +50,7 @@ In addition to the main function of "custom commands", plugin also include other
 	  - Has permission: `Permission`
 	  - Has placeholder: `HasPlaceholder`
 	  - Player attributes: `Player` (More player attributes provided by some BukkitAPI)
-	  - Player attributes: `World` (More world attributes provided by some BukkitAPI)
+	  - World attributes: `World` (More world attributes provided by some BukkitAPI)
 - **TAB Completer** (Functions can be infinitely nested)
   - *After executing all functions, the merged results of all recipes will be returned as the automatic filling content for this time*
   - **Functions**:
@@ -71,7 +71,7 @@ In addition to the main function of "custom commands", plugin also include other
 	  - Has permission: `Permission`
 	  - Has placeholder: `HasPlaceholder`
 	  - Player attributes: `Player` (More player attributes provided by some BukkitAPI)
-	  - Player attributes: `World` (More world attributes provided by some BukkitAPI)
+	  - World attributes: `World` (More world attributes provided by some BukkitAPI)
 - JSON Components (You can edit JSON component placeholders directly here to distinguish them from other commands.)
 > JSON component is a functional text that acts on the chat bar, such as a window displayed when the mouse hovers over text, clicking on text to execute commands, and so on.
 - Item Collection (You can use commands to add item in hand to collection, or simply customize an item to collection.)
