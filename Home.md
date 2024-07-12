@@ -1,6 +1,6 @@
 # Preface
 Since I started developing MineCraft server plugins and was exposed to the operation and maintenance work of MineCraft servers, I have found managing and defining commands in the server to be a very troublesome works. Sometimes I only need a command to send a sentence after entering the main command, so I need to specifically write a new plugin and implement a new command executor.
-No plugins of the same type can be found on online platforms (or they are difficult to use), making them unfriendly to some new server owners. Therefore, I have decided to write a simple command management plugin that comes with some common function functions and can be edited directly in YAML file. That is **LiteCommandEditor**.
+I cannot find any plugins that meet the functional requirements (or they are difficult to use), making them unfriendly to some new server owners. Therefore, I have decided to write a simple command management plugin that comes with some common function functions and can be edited directly in YAML file. That is **LiteCommandEditor**.
 Although the functionality of such a "pseudo script" plugin is limited, the upper limit of the functionality depends on your level of thinking and logical thinking, and the lower limit is as low as you can use it as long as you can edit the configuration file.
 
 # What is LiteCommandEditor
