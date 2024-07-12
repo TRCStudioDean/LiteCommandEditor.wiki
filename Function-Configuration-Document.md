@@ -257,11 +257,10 @@ Sounds:
 ### Reward Items
 - **Description**: When running this function, reward the command executor (must be a player) or other players with items.
 - **Format**: `[ItemID]` or `[ItemID]:[Amount]` or `[ItemID]:[Amount]:[TargetPlayer]`
-> `[ItemID]` can be the ID of an item or **the name of an item in the ItemCollection**.
-> `[Amount]` [Amount] can be a range value, generate a random number within a range in the format of [minimum-maximum]. 
->  For example, [1-32] refers to randomly giving 1 to 32 items.
-> `[TargetPlayer]` can be a placeholder that is replaced with the player's name when the function executed.
->  Usage: "/litecommandeditor itemcollection create" can add the item in hand to ItemCollection with a specified name.
+  - `[ItemID]` can be the ID of an item or **the name of an item in the ItemCollection**.
+  - `[Amount]` [Amount] can be a range value, generate a random number within a range in the format of [minimum-maximum]. For example, [1-32] refers to randomly giving 1 to 32 items.
+  - `[TargetPlayer]` can be a placeholder that is replaced with the player's name when the function executed.
+  -  Usage: "/litecommandeditor itemcollection create" can add the item in hand to ItemCollection with a specified name.
 > Note: For versions below 1.12.2, due to some items having special values, [ItemID] can be written as **[ItemID-SpecialValue]**. 
 > For example, the **Golden Apple** and the **Enchanted Golden Apple** are both GOLDEN_APPLE, but the regular Golden Apple has a special value of 0 and the enchanted Golden Apple has a special value of 1.
 - **Item IDs**: [`Click Here`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
@@ -289,11 +288,10 @@ Reward-Items:
 ### Take Items
 - **Description**: When running this function, take items from the command executor (must be a player) or other players.
 - **Format**: `[ItemID]` or `[ItemID]:[Amount]` or `[ItemID]:[Amount]:[TargetPlayer]`
-> `[ItemID]` can be the ID of an item or **the name of an item in the ItemCollection**.
-> `[Amount]` [Amount] can be a range value, generate a random number within a range in the format of [minimum-maximum]. 
->  For example, [1-32] refers to randomly giving 1 to 32 items.
-> `[TargetPlayer]` can be a placeholder that is replaced with the player's name when the function executed.
->  Usage: "/litecommandeditor itemcollection create" can add the item in hand to ItemCollection with a specified name.
+  - `[ItemID]` can be the ID of an item or **the name of an item in the ItemCollection**.
+  - `[Amount]` [Amount] can be a range value, generate a random number within a range in the format of [minimum-maximum]. For example, [1-32] refers to randomly giving 1 to 32 items.
+  - `[TargetPlayer]` can be a placeholder that is replaced with the player's name when the function executed.
+  -  Usage: "/litecommandeditor itemcollection create" can add the item in hand to ItemCollection with a specified name.
 > Note: For versions below 1.12.2, due to some items having special values, [ItemID] can be written as **[ItemID-SpecialValue]**. 
 > For example, the **Golden Apple** and the **Enchanted Golden Apple** are both GOLDEN_APPLE, but the regular Golden Apple has a special value of 0 and the enchanted Golden Apple has a special value of 1.
 - **Item IDs**: [`Click Here`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
