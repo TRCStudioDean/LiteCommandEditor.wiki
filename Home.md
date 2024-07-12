@@ -13,6 +13,12 @@ In addition to the main function of "custom commands", plugin also include other
 - Runtime environment for Java8 or above.
 - PlaceholderAPI (Optional)
 
+---
+
+### Create a new custom command: [**Click here to start**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document)
+
+---
+
 ## Features
 
 ### Custom Command (Major Function)
