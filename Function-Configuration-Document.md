@@ -23,6 +23,7 @@ When a custom command is input or executed, the following preset placeholders wi
     |:- |:-
     | "/test subcmd1" | [1] = subcmd1
     | "/test subcmd1 subcmd2" | [1] = subcmd1, [2] = subcmd2
+- `{main_command}`: will be replaced with the current executing main command (when multiple aliases are set for the main command, this placeholder can be used to distinguish which main command was executed)
 - `{sender}`: will be replaced with the name of the command executor (if console, it is "CONSOLE")
 - `{sender_type}`: will be replaced with the name of sender type.
     | Sender Type | Placeholder Result
@@ -40,6 +41,7 @@ When a custom command is input or executed, the following preset placeholders wi
   - Execute other commands: [`Commands`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Commands)
   - Reward items: [`Reward-Items`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Reward-Items)
   - Take items: [`Take-Items`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Take-Items)
+  - Server teleport: [`Server-Teleport`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Server-Teleport)
   - Send titles: [`Titles`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Titles) (Can only be used by players)
   - Send action-bars: [`Action-Bars`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Action-Bars) (Can only be used by players)
   - Play sounds: [`Sounds`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Sounds) (Can only be used by players)
@@ -316,6 +318,29 @@ Take-Items:
   - 'Earth' #Take an item named Earth from the command sender (provided that there is indeed an item named Earth in the item collection)
 ```
 
+### Server Teleport
+- **Description**: When running this function, transmitted the command executor (must be a player) or other players to another server.
+- **Format**: `[ServerName]` or `[ServerName]:[TargetPlayer]`
+> can be the name of an online player, or "[all]" meaning all online players. 
+> Note: The current server must be in a BungeCord or Velocity proxy environment for this function to take effect
+- **Function Specification**:
+```
+Command-Executor:
+    [FunctionName]:
+        ...Another options...
+        Server-Teleport:
+          - ...Server1...
+        ...Another options...
+```
+- **Example**:
+```
+Server-Teleport:
+  - 'Lobby' #Transfer the command executor to the Lobby server
+  - 'Lobby:Steve' #Transfer Steve to the Lobby server
+  - 'Lobby:[1]' #Transfer the player specified in the first sub command to the Lobby server
+  - 'Lobby:[all]' #Transfer all online players to the Lobby server
+```
+
 ### Set-Placeholders
 - **Description**: Set or remove a placeholder.
 > The placeholders here can be used anywhere and will not be cleared after the command execution is completed.
@@ -416,6 +441,7 @@ Command-Executor:
   | SOUND | Play sounds
   | REWARD_ITEM | Reward items
   | TAKE_ITEM | Take items
+  | SERVER_TELEPORT | Server teleport
   | PLAYER_FUNCTION | Execute player functions
   | WORLD_FUNCTION | Execute world functions
 - **Example**:
@@ -455,6 +481,11 @@ Compound-Functions:
   Sound: ENTITY_EXPERIENCE_ORB_PICKUP
   Pitch: 1.0
   Volume: 1.0
+- Type: DELAY
+  Delay: 1.0
+  
+- Type: SERVER_TELEPORT
+  Server-Teleport: 'Lobby'
 - Type: DELAY
   Delay: 1.0
   
