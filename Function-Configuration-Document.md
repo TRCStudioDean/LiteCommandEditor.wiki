@@ -89,7 +89,7 @@ Tab-Completer:
 
 ---
 
-### Messages
+## Messages
 - **Description**: The messages to be sent when running this function.
 - **Example**:
 ```
@@ -101,7 +101,7 @@ Command-Executor:
         ...Another options...
 ```
 
-### Broadcast
+## Broadcast
 - **Description**: The broadcast to be sent when running this function.
 - **Example**:
 ```
@@ -129,7 +129,7 @@ Command-Executor:
         ...Another options...
 ```
 
-### Titles
+## Titles
 - **Description**: The title message sent to the command executor (must be a player) when running this function.
 > According to the specifications set for a single title, multiple title messages can be sent in a top-down order.
 - **Function Specification**:
@@ -176,7 +176,7 @@ Titles:
     Delay: 0.4
 ```
 
-### Action Bars
+## Action Bars
 - **Description**: The action-bar message sent to the command executor (must be a player) when running this function.
 > According to the specifications set for a single action-bar, multiple action-bars can be sent in a top-down order.
 - **Function Specification**:
@@ -213,7 +213,7 @@ Action-Bars:
     Delay: 0.4
 ```
 
-### Sounds
+## Sounds
 - **Description**: The sounds sent to the command executor (must be a player) when running this function.
 > According to the specifications set for a sound, multiple sounds can be sent in a top-down order.  
 > If there is no delay between sounds, multiple sounds will repeat and the same sound will increase the volume.
@@ -256,7 +256,7 @@ Sounds:
     Delay: 0.4
 ```
 
-### Reward Items
+## Reward Items
 - **Description**: When running this function, reward the command executor (must be a player) or other players with items.
 - **Format**: `[ItemID]` or `[ItemID]:[Amount]` or `[ItemID]:[Amount]:[TargetPlayer]`
   - `[ItemID]` can be the ID of an item or **the name of an item in the ItemCollection**.
@@ -287,7 +287,7 @@ Reward-Items:
   - 'Earth' #Give an item named Earth to the command sender (provided that there is indeed an item named Earth in the item collection)
 ```
 
-### Take Items
+## Take Items
 - **Description**: When running this function, take items from the command executor (must be a player) or other players.
 - **Format**: `[ItemID]` or `[ItemID]:[Amount]` or `[ItemID]:[Amount]:[TargetPlayer]`
   - `[ItemID]` can be the ID of an item or **the name of an item in the ItemCollection**.
@@ -318,7 +318,7 @@ Take-Items:
   - 'Earth' #Take an item named Earth from the command sender (provided that there is indeed an item named Earth in the item collection)
 ```
 
-### Server Teleport
+## Server Teleport
 - **Description**: When running this function, transmitted the command executor (must be a player) or other players to another server.
 - **Format**: `[ServerName]` or `[ServerName]:[TargetPlayer]`
 > can be the name of an online player, or "[all]" meaning all online players.  
@@ -341,7 +341,7 @@ Server-Teleport:
   - 'Lobby:[all]' #Transfer all online players to the Lobby server
 ```
 
-### Set-Placeholders
+## Set-Placeholders
 - **Description**: Set or remove a placeholder.
 > The placeholders here can be used anywhere and will not be cleared after the command execution is completed.
 - **Format**: Set: `[Key]:[Value]` | Remove: `[Key]:null`
@@ -368,7 +368,7 @@ Set-Placeholders:
 - 'example_1': null #Delete a placeholder named {example_1}
 ```
 
-### Player-Functions
+## Player-Functions
 - **Description**: More functions provided by Bukkit API with a specific player as an instance.
 - **Format**: `[FunctionName]:[Player]:[Options]...`
 - **Functions**: [`Click Here`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Player-Functions-Document)
@@ -390,7 +390,7 @@ Player-Functions:
 - 'SetDisplayName:{sender}:[Flying] {sender}' #Set the display name of the command executor (if a player) to: "[Flying] PlayerName"
 ```
 
-### World-Functions
+## World-Functions
 - **Description**: More functions provided by Bukkit API with a specific world as an instance.
 - **Format**: `[FunctionName]:[WorldName]:[Options]...`
 - **Functions**: [`Click Here`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/World-Functions-Document)
@@ -412,7 +412,7 @@ World-Functions:
 - 'SetDifficulty:world:PEACEFUL' #Set the difficulty of the world "world"(World name) to "Peaceful"
 ```
 
-### Compound-Functions
+## Compound-Functions
 - **Description**: Put multiple functions into a list for execution.
 > Due to the fact that each function can only be executed once in a single function module by default, using compound functions allows the same function to run multiple times in sequence within a function module.
 - **Function Specification**:
@@ -510,7 +510,7 @@ Compound-Functions:
   Delay: 1.0
 ```
 
-### Sub-Functions
+## Sub-Functions
 
 *This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*
 - **Description**: Using this function as the parent function, continue to nest the sub-functions further down.
@@ -582,7 +582,7 @@ Tab-Completer: {}
 
 ---
 
-### Permission
+## Permission
 
 *This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*
 - **Description**: The permission required for the command executor to execute this function.
@@ -598,7 +598,7 @@ Command-Executor:
 Tab-Completer: {}
 ```
 
-### Break
+## Break
 
 *This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*
 - **Description**: After running the current function, no other functions after it will be executed
@@ -623,7 +623,7 @@ Command-Executor:
 Tab-Completer: {}
 ```
 
-### Priority
+## Priority
 - **Description**: Priority used to adjust the execution sequence of function module.
 > The default priority value for all functions is 0. When the priority of functions under the same module is the same, a top-down priority will be taken.  
 > On the contrary, the higher the priority value, the earlier the execution sequence.
@@ -654,7 +654,7 @@ Command-Executor:
         ...Another options...
 ```
 
-### Sequence
+## Sequence
 - **Description**: Adjust the sequence of functions in the module.
 - **Types**:
   | Type | Function
@@ -714,7 +714,7 @@ Command-Executor:
         - 'This is the broadcast of function 2, which will be broadcasted after sending the message.'
 ```
 
-### Conditions
+## Conditions
 
 *This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*
 - **Description**: The conditions that need to be met while executing this function.
@@ -723,16 +723,17 @@ Command-Executor:
   Example:  
   - Hello World! -> HelloWorld!
   - Hello "The World"! -> HelloThe World!
-- **Condition List**:
-  | Action | Name
+- **Condition List**: (Click to view details)
+  | Action | Condition Name
   |:-|:-
-  | Comparison object | Comparison
-  | Has items | HasItem
-  | Number attributes | Number
-  | Has permissions | Permission
-  | Has placeholders | HasPlaceholder
-  | Player attributes | Player [Click Here](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Preset-Player-Conditions-Decument)
-  | World attributes | World [Click Here](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Preset-World-Conditions-Decument)
+  | Comparison object | [Comparison](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Comparison-object)
+  | Has items | [HasItem](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Has-items)
+  | Number attributes | [Number](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Number-attributes)
+  | Has permissions | [Permission](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Has-permissions)
+  | Has placeholders | [HasPlaceholder](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Has-placeholders)
+  | Regular expression matcher | [Matcher](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#regular-expression-matcher)
+  | Player attributes | [Player](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Player-attributes)  [Document](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Preset-Player-Conditions-Decument)
+  | World attributes | [World](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#World-attributes)  [Document](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Preset-World-Conditions-Decument)
 - **Function Specification**:
 ```
 Command-Executor:
@@ -772,7 +773,7 @@ Tab-Completer:
   | !== | Check if the text on both sides is not exactly the same (if it is a number, check if the numbers are unequal)
 - **Example**:
 
-**Comparison objects**
+### Comparison objects
 ```
 #This is the default condition type
 Conditions:
@@ -789,7 +790,7 @@ Conditions:
 - '{sender_type} == Console || Permission:examplecommand.use' #Determine whether the command sender is console or has permission examplecommand.use
 ```
 
-**Has items**
+### Has items
 ```
 #Format: "HasItem:[ItemID]:[Amount]:[TargetPlayer]" or "HasItem:[ItemID-SpecialValue]:[Amount]:[TargetPlayer]"
 #[ItemID] can be the ID of an item or **the name of an item in the ItemCollection**.
@@ -807,7 +808,7 @@ Conditions:
 - '!HasItem:DIAMOND:1' #Check if the command executor has no diamonds
 ```
 
-**Number attributes**
+### Number attributes
 ```
 #Format: "Number:[Text]:[Attribute]"
 #[Attribute] as follow:
@@ -826,7 +827,7 @@ Conditions:
 - '!Number:[1]:IsDouble' #Determine if the first subcommand is not a number
 ```
 
-**Has permission**
+### Has permission
 ```
 #Format: "Permission:[Permission]:[TargetPlayer]"
 #Add the symbol '!' at the forefront of the format It can make the judgment result opposite.
@@ -837,7 +838,7 @@ Conditions:
 - '!Permission:litecommandeditor.example' #Determine if the command executor does not have litecommandeditor.example permission
 ```
 
-**Has placeholder**
+### Has placeholder
 ```
 #Format: "HasPlaceholder:[PlaceholderName]"
 #Check if the specified placeholder exists in the current placeholder list (can be used in conjunction with the function "Set-Placeholders")
@@ -848,7 +849,17 @@ Conditions:
 - '!HasPlaceholder:test' #Determine if there is no placeholder named {test} in the current environment
 ```
 
-**Player attributes**
+### Regular expression matcher
+```
+#Format: "Matcher:[RegularExpression]:[Text]"
+#Used to match whether the text conforms to regular expressions.
+#Add the symbol '!' at the forefront of the format It can make the judgment result opposite.
+Conditions:
+- 'Matcher:[a-zA-Z0-9]{5}:MineCraft' #Determine whether "Minecraft" conforms to the regular expression "[a-zA-Z0-9]{5}" (the result is true)
+- '!Matcher:[a-zA-Z0-9]{5}:MineCraft' #Determine whether "Minecraft" not conforms to the regular expression "[a-zA-Z0-9]{5}" (the result is true)
+```
+
+### Player attributes
 [Click to view document](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Preset-Condition-Document#Preset-Conditions-of-Player)
 ```
 #Format: "Player:[Name]:[Attributes]"
@@ -859,7 +870,7 @@ Conditions:
 - '!Player:[1]' #Determine whether the player specified in the first sub command is offline
 ```
 
-**World attributes**
+### World attributes
 [Click to view document](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Preset-Condition-Document#Preset-Conditions-of-World)
 ```
 #Format: "World:[Name]:[Attributes]"
@@ -870,7 +881,7 @@ Conditions:
 - '!World:[1]' #Determine whether the world specified by the first sub command not exists
 ```
 
-### Recipes 
+## Recipes 
 - **Description**: Recipes of TAB result
 - **Preset recipes**:
   - Text: `'[Text]'` (It can be fixed text or a placeholder)
@@ -902,7 +913,7 @@ Recipes:
 - 'commands:version ' #Return the TAB content when '/version ' is entered.
 ```
 
-### Exceptions of recipes
+## Exceptions of recipes
 - **Description**: Delete the specified content in the recipes
 - **Function Specification**:
 ```
