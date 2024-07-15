@@ -2,6 +2,12 @@
 This is some preset conditions for the 'Conditions' option in the function, written based on **BukkitAPI/Minecraft 1.16.5**，so some conditions may not be effective (this feature will continue to be expanded and optimized in the future)
 **Preset condition** only pre wraps some of the original functions in the Bukkit API. Filling in the matching parameters can return a Boolean result (true/false), which can be used for function condition filtering.
 
+### Special note
+By default, **all spaces in conditional expressions will be removed**. If the expression requires spaces, please wrap the string in double quotes **""**.  
+Example:  
+- Hello World! -> HelloWorld!
+- Hello "The World"! -> HelloThe World!
+
 # Compass
 - [**Preset Conditions of Player**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Preset-Condition-Document#Preset-Conditions-of-Player)
 - [**Preset Conditions of World**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Preset-Condition-Document#Preset-Conditions-of-World)
