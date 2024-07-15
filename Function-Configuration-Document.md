@@ -33,7 +33,7 @@ When a custom command is input or executed, the following preset placeholders wi
     | Command Block | CommandBlock
     | Command Block Minecart | CommandBlockMinecart
 
-## Command Executor Function
+# Command Executor Function
 - **Description**: Each command executor setting 'Command-Executor' itself is a main function that can contain countless branch functions for handling various situations of input commands. Functions can be infinitely nested with consistent specifications.
 - **Functions**: (Click to view)
   - Send messages: [`Messages`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Messages)
@@ -67,7 +67,7 @@ Command-Executor:
     ...
 ```
 
-## TAB Completer Function
+# TAB Completer Function
 - **Description**: Each TAB Completer setting 'Tab Completer' itself is a main function that can contain countless branch functions, used to recognize the commands already entered in the current command line/chat bar, and return automatically filled content. It will return the merged results of all its recipes as the auto fill content after executing all functions. Functions can be infinitely nested with consistent specifications.
 - **Functions**: (Click to view)
   - Recipes of TAB result: [`Recipes`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Recipes)
