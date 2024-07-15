@@ -215,7 +215,7 @@ Action-Bars:
 
 ### Sounds
 - **Description**: The sounds sent to the command executor (must be a player) when running this function.
-> According to the specifications set for a sound, multiple sounds can be sent in a top-down order. 
+> According to the specifications set for a sound, multiple sounds can be sent in a top-down order.  
 > If there is no delay between sounds, multiple sounds will repeat and the same sound will increase the volume.
 - **Sound list**: [`Click Here`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
 - **Function Specification**:
@@ -263,7 +263,7 @@ Sounds:
   - `[Amount]` [Amount] can be a range value, generate a random number within a range in the format of [minimum-maximum]. For example, [1-32] refers to randomly giving 1 to 32 items.
   - `[TargetPlayer]` can be a placeholder that is replaced with the player's name when the function executed.
   -  Usage: "/litecommandeditor itemcollection create" can add the item in hand to ItemCollection with a specified name.
-> Note: For versions below 1.12.2, due to some items having special values, [ItemID] can be written as **[ItemID-SpecialValue]**. 
+> Note: For versions below 1.12.2, due to some items having special values, [ItemID] can be written as **[ItemID-SpecialValue]**.  
 > For example, the **Golden Apple** and the **Enchanted Golden Apple** are both GOLDEN_APPLE, but the regular Golden Apple has a special value of 0 and the enchanted Golden Apple has a special value of 1.
 - **Item IDs**: [`Click Here`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 - **Function Specification**:
@@ -294,7 +294,7 @@ Reward-Items:
   - `[Amount]` [Amount] can be a range value, generate a random number within a range in the format of [minimum-maximum]. For example, [1-32] refers to randomly giving 1 to 32 items.
   - `[TargetPlayer]` can be a placeholder that is replaced with the player's name when the function executed.
   -  Usage: "/litecommandeditor itemcollection create" can add the item in hand to ItemCollection with a specified name.
-> Note: For versions below 1.12.2, due to some items having special values, [ItemID] can be written as **[ItemID-SpecialValue]**. 
+> Note: For versions below 1.12.2, due to some items having special values, [ItemID] can be written as **[ItemID-SpecialValue]**.  
 > For example, the **Golden Apple** and the **Enchanted Golden Apple** are both GOLDEN_APPLE, but the regular Golden Apple has a special value of 0 and the enchanted Golden Apple has a special value of 1.
 - **Item IDs**: [`Click Here`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 - **Function Specification**:
@@ -321,7 +321,7 @@ Take-Items:
 ### Server Teleport
 - **Description**: When running this function, transmitted the command executor (must be a player) or other players to another server.
 - **Format**: `[ServerName]` or `[ServerName]:[TargetPlayer]`
-> can be the name of an online player, or "[all]" meaning all online players. 
+> can be the name of an online player, or "[all]" meaning all online players.  
 > Note: The current server must be in a BungeCord or Velocity proxy environment for this function to take effect
 - **Function Specification**:
 ```
@@ -625,7 +625,7 @@ Tab-Completer: {}
 
 ### Priority
 - **Description**: Priority used to adjust the execution sequence of function module.
-> The default priority value for all functions is 0. When the priority of functions under the same module is the same, a top-down priority will be taken.
+> The default priority value for all functions is 0. When the priority of functions under the same module is the same, a top-down priority will be taken.  
 > On the contrary, the higher the priority value, the earlier the execution sequence.
 - **Format**: `Priority: [Number]` (Must be a integer)
 - **Function Specification**:
@@ -719,6 +719,10 @@ Command-Executor:
 *This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*
 - **Description**: The conditions that need to be met while executing this function.
 - **Important**: [Preset Placeholders](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Preset-Placeholders)
+- **Special note**: By default, all spaces in conditional expressions will be removed. If the expression requires spaces, please wrap the string in double quotes.  
+  Example:  
+  - Hello World! -> HelloWorld!
+  - Hello "The World"! -> HelloThe World!
 - **Condition List**:
   | Action | Name
   |:-|:-
@@ -747,17 +751,15 @@ Tab-Completer:
         - ...Condition3...
         ...Another options...
 ```
-- **List of logical operation symbols**:
-> In single line condition setting, multiple conditions can be set and logical operation symbols can be used between them to define their correlation.
-> If multiple line conditions are set, it is equivalent to a logical AND, meaning that the function can only be executed if all multiple line conditions are true.
-
+- **List of logical operation symbols**:  
+  In single line condition setting, multiple conditions can be set and logical operation symbols can be used between them to define their correlation.   
+  If multiple line conditions are set, it is equivalent to a logical AND, meaning that the function can only be executed if all multiple line conditions are true.  
   | Symbol | Action
   |:-|:-
   | && | True when the conditions on both sides are true
   | \\|\\| | True when one of the conditions on both sides is true
-- **List of logical judgement symbols**:
-> In a single condition, logical judgment symbols can be used to determine the relationship between two objects.
-
+- **List of logical judgement symbols**:  
+  In a single condition, logical judgment symbols can be used to determine the relationship between two objects.  
   | Symbol | Action
   |:-|:- 
   | > | Determine if the number on the left is greater than the number on the right
