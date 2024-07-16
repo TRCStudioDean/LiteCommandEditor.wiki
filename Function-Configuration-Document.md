@@ -586,7 +586,7 @@ Tab-Completer: {}
 
 *This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*
 - **Description**: The permission required for the command executor to execute this function.
-- **Format**: `Permission: [Permission]`
+- **Format**: `Permission: [Permission/Permission List]`
 - **Function Specification**:
 ```
 Command-Executor:
