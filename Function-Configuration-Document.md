@@ -690,6 +690,7 @@ Command-Executor:
   | SOUND | Play sounds
   | REWARD_ITEM | Reward items
   | TAKE_ITEM | Take items
+  | SERVER_TELEPORT | Server teleport
   | PLAYER_FUNCTIONS | Execute player functions
   | WORLD_FUNCTIONS | Execute world functions
   | COMPOUND_FUNCTION | Compound functions
@@ -710,6 +711,7 @@ Command-Executor:
         - SOUND
         - REWARD_ITEM
         - TAKE_ITEM
+		- SERVER_TELEPORT
         - PLAYER_FUNCTIONS
         - WORLD_FUNCTIONS
         - COMPOUND_FUNCTION
