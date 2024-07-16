@@ -24,6 +24,7 @@ When a custom command is input or executed, the following preset placeholders wi
     | "/test subcmd1" | [1] = subcmd1
     | "/test subcmd1 subcmd2" | [1] = subcmd1, [2] = subcmd2
 - `{main_command}`: will be replaced with the current executing main command (when multiple aliases are set for the main command, this placeholder can be used to distinguish which main command was executed)
+- `{time_millis}`: will be replaced with the current system millisecond time
 - `{sender}`: will be replaced with the name of the command executor (if console, it is "CONSOLE")
 - `{sender_type}`: will be replaced with the name of sender type.
     | Sender Type | Placeholder Result
