@@ -35,6 +35,17 @@ When a custom command is input or executed, the following preset placeholders wi
 
 # Command Executor Function
 - **Description**: Each command executor setting 'Command-Executor' itself is a main function that can contain countless branch functions for handling various situations of input commands. Functions can be infinitely nested with consistent specifications.
+> Special note: Some settings support both YAML **array format** and **object format**  
+> The options that can be used in this format are as follows:  
+> Function settings: Messages, Broadcast, Commands, Server-Teleport, Reward-Items, Take-Items, Player-Functions, World-Functions 
+> Attribute settings: Conditions, Permission  
+> For example, the Messages option can be in the following two formats:  
+```
+   Messages: 'Hello World'
+   Messages:
+   - 'Hello World1'
+   - 'Hello World2'
+```
 - **Functions**: (Click to view)
   - Send messages: [`Messages`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Messages)
   - Broadcast: [`Broadcast`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Broadcast)
@@ -69,6 +80,17 @@ Command-Executor:
 
 # TAB Completer Function
 - **Description**: Each TAB Completer setting 'Tab Completer' itself is a main function that can contain countless branch functions, used to recognize the commands already entered in the current command line/chat bar, and return automatically filled content. It will return the merged results of all its recipes as the auto fill content after executing all functions. Functions can be infinitely nested with consistent specifications.
+> Special note: Some settings support both YAML **array format** and **object format**  
+> The options that can be used in this format are as follows:  
+> Function settings: Recipes, Exceptions  
+> Attribute settings: Conditions, Permission  
+> For example, the Recipes option can be in the following two formats:  
+```
+   Recipes: 'HelloWorld'
+   Recipes:
+   - 'HelloWorld1'
+   - 'HelloWorld2'
+```
 - **Functions**: (Click to view)
   - Recipes of TAB result: [`Recipes`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Recipes)
   - Exceptions of recipes [`Exceptions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Exceptions) 
