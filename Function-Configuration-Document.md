@@ -683,7 +683,7 @@ Command-Executor:
   | Type | Function
   |:-|:-
   | SET_PLACEHOLDERS | Set placeholders
-  | MESSAGES | Send messages
+  | MESSAGE | Send messages
   | BROADCAST | Broadcast
   | COMMAND | Execute other commands
   | TITLE | Send title messages
@@ -704,7 +704,7 @@ Command-Executor:
     'Function':
         Sequence:
         - SET_PLACEHOLDERS
-        - MESSAGES
+        - MESSAGE
         - BROADCAST
         - COMMAND
         - TITLE
@@ -726,7 +726,7 @@ Command-Executor:
     'Function1':
         Sequence:
         - 'BROADCAST'
-        - 'MESSAGES'
+        - 'MESSAGE'
         Messages:
         - 'This is the message for function 1, which will be sent after broadcasting.'
         Broadcast:
