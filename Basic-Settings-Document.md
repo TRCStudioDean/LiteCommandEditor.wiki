@@ -14,6 +14,7 @@ Configuration file for reference:
 1. Create a new file in the "plugins/LiteCommandEditor/Commands" Folder
 2. Edit the file name "[Name].yml", for example: Example.yml (it is recommended that the file name be consistent with the command name for recognition)
 3. Open the file and write the following content to it (Requirements)
+> Tip: You can create more folders in the directory to manage the classification of custom command configuration files. When loading the plugin, all configuration files in the directory will be loaded.
 ```
 Enabled: true
 Prefix: [CommandPrefix] #If this option is not filled in, it defaults to "litecommandeditor"
