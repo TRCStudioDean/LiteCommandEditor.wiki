@@ -29,10 +29,10 @@ Tab-Completer: {} #Tab completer options waiting for editing
 - [**Enabled**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Enabled)
 - [**Prefix**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Prefix)
 - [**Name**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Name)
-- [**Aliases (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Aliases-(Optional))
-- [**Permission (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Permission-(Optional))
-- [**Description (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Description-(Optional))
-- [**Usage (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Usage-(Optional))
+- [**Aliases (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Aliases-Optional)
+- [**Permission (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Permission-Optional)
+- [**Description (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Description-Optional)
+- [**Usage (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Usage-Optional)
 
 ## Special Settings Description Document
 - [**Command Executor**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Command-Executor)
