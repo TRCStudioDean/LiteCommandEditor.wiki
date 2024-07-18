@@ -29,18 +29,18 @@ Tab-Completer: {} #Tab completer options waiting for editing
 - [**Enabled**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Enabled)
 - [**Prefix**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Prefix)
 - [**Name**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Name)
-- [**Aliases (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Aliases-Optional)
-- [**Permission (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Permission-Optional)
-- [**Description (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Description-Optional)
-- [**Usage (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Usage-Optional)
+- [**Aliases (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Aliases)
+- [**Permission (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Permission)
+- [**Description (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Description)
+- [**Usage (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Usage)
 
 ## Special Settings Description Document
 - [**Command Executor**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Command-Executor)
 - [**TAB Completer**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#TAB-Completer)
 
 ## Other Settings Description Document
-- [**JSON Components Settings (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#JSON-Components-Settings-(Optional))
-- [**Item Collection (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Item-Collection-(Optional))
+- [**JSON Components Settings (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#JSON-Components-Settings)
+- [**Item Collection (Optional)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Basic-Settings-Document#Item-Collection)
 
 ---
 
@@ -82,7 +82,7 @@ This option must be filled in, otherwise the configuration file for this command
 Name: 'example' #Name is "/example"
 ```
 
-### Aliases (Optional)
+### Aliases
 - **Description**: The aliases of the main command
 - **Option**: `Aliases`
 
@@ -95,7 +95,7 @@ Aliases: #This command configuration file can also be triggered using "/lcewiki"
 - 'lcewiki'
 ```
 
-### Permission (Optional)
+### Permission
 - **Description**: The permission of the main command
 - **Option**: `Permission`
 
@@ -105,7 +105,7 @@ This permission applies to the entire command. If the player does not have this 
 Permission: litecommandeditor.customcommand.example
 ```
 
-### Description (Optional)
+### Description
 - **Description**: The description of the main command
 - **Option**: `Description`
 
@@ -115,7 +115,7 @@ This description will be displayed in the "/litecommandeditor info" or "/help" c
 Description: Here are the description for this command
 ```
 
-### Usage (Optional)
+### Usage
 - **Description**: The usage of the main command
 - **Option**: `Usage`
 
@@ -156,7 +156,7 @@ Tab-Completer:
 	...
 ```
 
-### JSON Components Settings (Optional)
+### JSON Components Settings
 - **Description**: Used to set JSON Components, using corresponding placeholders in various settings in this article can make them the corresponding JSON components.
 The JSON components set here will also be added to the plugin's JSON component list, meaning you can use this command to configure the JSON components set in the file anywhere.
 Therefore, the greatest role of this setting in the command configuration file is to unify management and facilitate differentiation.
@@ -172,7 +172,7 @@ JSON-Components:
   ...
 ```
 
-### Item Collection (Optional)
+### Item Collection
 - **Description**: This option is used to manually create items with special parameters, making it convenient to directly use the NBT and other data of the item in the custom command configuration file.
 Meanwhile, the command `/litecommandeditor itemcollection` can also be used to serialize and save items in the game directly under this setting.
 - **Option**: `Item-Collection`
