@@ -913,7 +913,7 @@ Conditions:
   - Online player list: `'players:[all/RegularExpression]'` ([all] refers to returning the names of all online players)
   - Item IDs: `'items:[all/RegularExpression]'` ([all] refers to returning the names of all Item IDs)
   - Sound IDs: `'sounds:[all/RegularExpression]'` ([all] refers to returning the names of all Sound IDs)
-  - Inherit the recipe of the specified command: `'commands:[Command]` (Copy the TAB content of the specified command)
+  - Inherit the recipe of the specified command: `'command:[Command]` (Copy the TAB content of the specified command)
 - **Function Specification**:
 ```
 Tab-Completer:
@@ -935,7 +935,7 @@ Recipes:
 - 'players:[a-zA-Z0-9_]{7}' #Return player names with a length of 7 characters from all online player names (which can also be other regular expressions, here are only three examples)
 - 'items:[all]' #Return all item IDs
 - 'sounds:[all]' #Return all sound IDs
-- 'commands:version ' #Return the TAB content when '/version ' is entered.
+- 'command:version ' #Return the TAB content when '/version ' is entered.
 ```
 
 ## Exceptions of recipes
