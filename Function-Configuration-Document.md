@@ -174,7 +174,7 @@ Titles:
   #Multiple title messages can be sent by using a "-" symbol as a separator before them.
   - Title: '&dThis is title'
     Sub-Title: '&bThis is sub-title'
-    Delay: 1.0 #Delay time (Unit: second)
+    Delay: 10 #Delay time (Unit: tick, controlled by Config.yml 'Tick-Delay')
     Fade-In: 1.0 #Fade in time (Unit: second)
     Stay: 5.0 #Stay time (Unit: second)
     Fade-Out: 1.0 #Fade out time (Unit: second)
@@ -184,19 +184,19 @@ Titles:
 Titles:
   - Title: '&aTitle1'
     Sub-Title: '&aSub-title1'
-    Delay: 0.4
+    Delay: 4
   - Title: '&aTitle2'
     Sub-Title: '&bSub-title2'
-    Delay: 0.4
+    Delay: 4
   - Title: '&aTitle3'
     Sub-Title: '&cSub-title3'
-    Delay: 0.4
+    Delay: 4
   - Title: '&aTitle4'
     Sub-Title: '&dSub-title4'
-    Delay: 0.4
+    Delay: 4
   - Title: '&aTitle5'
     Sub-Title: '&eSub-title5'
-    Delay: 0.4
+    Delay: 4
 ```
 
 ## Action Bars
@@ -219,21 +219,21 @@ Action-Bars:
   #The following are the specifications for setting the action-bar message. 
   #Multiple action-bars can be sent by using a "-" symbol as a separator before them.
   - Text: '&dThis is a example text.'
-    Delay: 0.4 #Delay time (Unit: second)
+    Delay: 4 #Delay time (Unit: tick, controlled by Config.yml 'Tick-Delay')
 ```
 - **Example**:
 ```
 Action-Bars:
   - Text: '&aActionBar1'
-    Delay: 0.4
+    Delay: 4
   - Text: '&bActionBar2'
-    Delay: 0.4
+    Delay: 4
   - Text: '&cActionBar3'
-    Delay: 0.4
+    Delay: 4
   - Text: '&dActionBar4'
-    Delay: 0.4
+    Delay: 4
   - Text: '&eActionBar5'
-    Delay: 0.4
+    Delay: 4
 ```
 
 ## Sounds
@@ -259,7 +259,7 @@ Sounds:
   #The sound are mandatory option, while the rest are optional.
   #Multiple sounds can be sent by using a "-" symbol as a separator before them.
   - Sound: UI_TOAST_CHALLENGE_COMPLETE 
-    Delay: 1.0 #Delay time (Unit: second)
+    Delay: 10 #Delay time (Unit: tick, controlled by Config.yml 'Tick-Delay')
     Pitch: 1.0 
     Volume: 1.0 
     Broadcast: false #Can everyone hear it.
@@ -268,15 +268,15 @@ Sounds:
 ```
 Sounds:
   - Sound: ENTITY_EXPERIENCE_ORB_PICKUP
-    Delay: 0.4
+    Delay: 4
   - Sound: ENTITY_EXPERIENCE_ORB_PICKUP
-    Delay: 0.4
+    Delay: 4
   - Sound: ENTITY_EXPERIENCE_ORB_PICKUP
-    Delay: 0.4
+    Delay: 4
   - Sound: ENTITY_EXPERIENCE_ORB_PICKUP
-    Delay: 0.4
+    Delay: 4
   - Sound: ENTITY_EXPERIENCE_ORB_PICKUP
-    Delay: 0.4
+    Delay: 4
 ```
 
 ## Reward Items
@@ -455,7 +455,7 @@ Command-Executor:
 - **Function Types**:
   | Type | Action
   |:-|:-
-  | Delay | Delay time (Unit: second)
+  | Delay | Delay time (Unit: tick, controlled by Config.yml 'Tick-Delay')
   | MESSAGE | Send messages
   | BROADCAST | Broadcast
   | COMMAND | Execute other commands
@@ -474,63 +474,63 @@ Compound-Functions:
   Messages:
   - 'This is a example text'
 - Type: DELAY
-  Delay: 1.0
+  Delay: 10
   
 - Type: BROADCAST
   Broadcast:
   - 'This is a example text'
 - Type: DELAY
-  Delay: 1.0
+  Delay: 10
   
 - Type: COMMAN
   Commands:
   - 'server:say This is a example command'
 - Type: DELAY
-  Delay: 1.0
+  Delay: 10
   
 - Type: TITLE
   Title: 'Example Title'
   Sub-Title: 'Sub title'
   Stay: 5
 - Type: DELAY
-  Delay: 1.0
+  Delay: 10
   
 - Type: ACTION_BAR
   Text: 'Example action bars'
 - Type: DELAY
-  Delay: 1.0
+  Delay: 10
   
 - Type: SOUND
   Sound: ENTITY_EXPERIENCE_ORB_PICKUP
   Pitch: 1.0
   Volume: 1.0
 - Type: DELAY
-  Delay: 1.0
+  Delay: 10
   
 - Type: SERVER_TELEPORT
   Server-Teleport: 'Lobby'
 - Type: DELAY
-  Delay: 1.0
+  Delay: 10
   
 - Type: REWARD_ITEM
   Reward-Item: 'DIAMOND'
 - Type: DELAY
-  Delay: 1.0
+  Delay: 10
   
 - Type: TAKE_ITEM
   Take-Item: 'DIAMOND'
 - Type: DELAY
-  Delay: 1.0
+  Delay: 10
   
 - Type: PLAYER_FUNCTION
   Player-Function: 'Chat:{sender}:This is a example text.'
 - Type: DELAY
-  Delay: 1.0
+  Delay: 10
   
 - Type: WORLD_FUNCTION
   World-Function: 'SetDifficutly:world:PEACEFUL'
 - Type: DELAY
-  Delay: 1.0
+  Delay: 10
 ```
 
 ## Sub-Functions
