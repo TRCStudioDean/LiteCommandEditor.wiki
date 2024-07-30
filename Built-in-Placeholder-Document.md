@@ -46,8 +46,8 @@ Command-Executor:
 Command-Executor:
     'Example1':
         Messages:
-		- '{color:&aThis is an article with color retention}'
-		- '&aThis is an article without color retention'
+        - '{color:&aThis is an article with color retention}'
+        - '&aThis is an article without color retention'
 ```
 
 ## Player Attributes Placeholder Example
