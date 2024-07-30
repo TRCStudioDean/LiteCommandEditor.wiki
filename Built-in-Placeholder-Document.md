@@ -9,6 +9,46 @@ You can view the format and functional description of each placeholder here.
 
 **Special placeholders**
 - [**Arithmetic Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Arithmetic-Placeholder)
+- [**Color Retention Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Color-Retention-Placeholder)
+
+### Arithmetic Placeholder
+- **Format**: `{calculate:[Expression]}`
+- **Action**: Used to calculate the specified expression and replace the placeholder. (Supports parenthesis operation, it is recommended to nest it with other placeholders)
+- **Note**: If there is an error in the arithmetic expression, the placeholder will not be replaced.
+- **Example**:
+```
+Command-Executor:
+    'Example1':
+        Conditions:
+        - '{length} >= 1'
+        Break: true
+        Functions:
+            'Example1':
+                Conditions:
+                - 'number:isDouble:{calculate:[1]}' #Check if the calculation result is a number
+                Break: true
+                Messages:
+                - 'The calculation result of the expression you entered is: {calculate:[1]}'
+                - 'If this is the radius of a circle, then the area of the circle is: {calculate:{calculate:[1]} * {calculate:[1]} * 3.14}'
+            'Example2':
+                Messages:
+                - 'The arithmetic expression you entered is incorrect!'
+    'Example2':
+        Messages:
+        - 'Please enter an arithmetic expression!'
+```
+
+### Color Retention Placeholder
+- **Format**: `{color:[Text]}`
+- **Action**: If the content in `[Text]` contains color symbols or hexadecimal color expressions, they will not be replaced with placeholders.
+- **Example**:
+```
+Command-Executor:
+    'Example1':
+        Messages:
+		- '{color:&aThis is an article with color retention}'
+		- '&aThis is an article without color retention'
+```
 
 ## Player Attributes Placeholder Example
 ```
@@ -52,31 +92,4 @@ Command-Executor:
     'Example2':
         Messages:
         - 'You need to enter a valid world name!'
-```
-
-### Arithmetic Placeholder
-- **Format**: `{calculate:[Expression]}`
-- **Action**: Used to calculate the specified expression and replace the placeholder. (Supports parenthesis operation, it is recommended to nest it with other placeholders)
-- **Note**: If there is an error in the arithmetic expression, the placeholder will not be replaced.
-- **Example**:
-```
-Command-Executor:
-    'Example1':
-        Conditions:
-        - '{length} >= 1'
-        Break: true
-        Functions:
-            'Example1':
-                Conditions:
-                - 'number:isDouble:{calculate:[1]}' #Check if the calculation result is a number
-                Break: true
-                Messages:
-                - 'The calculation result of the expression you entered is: {calculate:[1]}'
-                - 'If this is the radius of a circle, then the area of the circle is: {calculate:{calculate:[1]} * {calculate:[1]} * 3.14}'
-            'Example2':
-                Messages:
-                - 'The arithmetic expression you entered is incorrect!'
-    'Example2':
-        Messages:
-        - 'Please enter an arithmetic expression!'
 ```
