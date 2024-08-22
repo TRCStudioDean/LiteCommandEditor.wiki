@@ -40,7 +40,7 @@ Command-Executor:
 
 ### Colourless Placeholder
 - **Format**: `{colourless:[Text]}`
-- **Action**: If the content in `[Text]` contains color symbols or hexadecimal color expressions, they will not be replaced with placeholders.
+- **Action**: If the content in `[Text]` contains color symbols or hexadecimal color expressions, they will not undergo staining.
 - **Example**:
 ```
 Command-Executor:
