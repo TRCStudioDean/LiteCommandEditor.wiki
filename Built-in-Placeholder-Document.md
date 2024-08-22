@@ -9,7 +9,7 @@ You can view the format and functional description of each placeholder here.
 
 **Special placeholders**
 - [**Arithmetic Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Arithmetic-Placeholder)
-- [**Color Retention Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Color-Retention-Placeholder)
+- [**Colourless Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Colourless-Placeholder)
 
 ### Arithmetic Placeholder
 - **Format**: `{calculate:[Expression]}`
@@ -38,16 +38,16 @@ Command-Executor:
         - 'Please enter an arithmetic expression!'
 ```
 
-### Color Retention Placeholder
-- **Format**: `{color:[Text]}`
+### Colourless Placeholder
+- **Format**: `{colourless:[Text]}`
 - **Action**: If the content in `[Text]` contains color symbols or hexadecimal color expressions, they will not be replaced with placeholders.
 - **Example**:
 ```
 Command-Executor:
     'Example1':
         Messages:
-        - '{color:&aThis is an article with color retention}'
-        - '&aThis is an article without color retention'
+        - '{colourless:&aThis is an colourless article}'
+        - '&aThis is an colored article'
 ```
 
 ## Player Attributes Placeholder Example
