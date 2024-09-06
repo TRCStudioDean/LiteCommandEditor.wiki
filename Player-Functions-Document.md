@@ -168,7 +168,7 @@ Click the function name to view details.
 ### PlaySound
 - **Action**: Play sound
 - **Format**: `[PlayerName]:PlaySound:[Sound]:[Volume]:[Pitch]`
-- **Description**: Sounds list: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+- **Tip**: Use the command to view a list of sounds: **/lce tools listNames sound**
 - **Example**: 'Steve:PlaySound:UI_BUTTON_CLICK:1:1' #Play the sound UI_BUTTON_CLICK to Steve, with a volume of 1 and a pitch of 1
 
 ### RecalculatePermissions
@@ -568,14 +568,17 @@ Click the function name to view details.
 
 ### SpawnParticle
 - **Action**: Spawn particle
-- **Format**: `[PlayerName]:SpawnParticle:[ParticleName]:[WorldName]:[X]:[Y]:[Z]:[Amount]`
-- **Description**: Particle list: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
-- **Example**: 'Steve:SpawnParticle:EXPLOSION_NORMAL:world:0:0:0:5' #Generate 5 explosive particles in the world with X=0, Y=0, Z=0
+- **Format**: `[PlayerName]:SpawnParticle:[ParticleName]:[WorldName]:[X]:[Y]:[Z]:[Count]:[OffsetX]:[OffsetY]:[OffsetZ]:[ExtraValue]`
+- **Tip**: Use the command to view a list of particles: **/lce tools listNames particle**
+- **Example**: 
+  - 'Steve:SpawnParticle:EXPLOSION_NORMAL:world:0:0:0:5' #Generate 5 explosive particles in the world with X=0, Y=0, Z=0
+  - 'Steve:SpawnParticle:EXPLOSION_NORMAL:{player:Steve:location_world}:0:0:0:1' #Generate an explosive particle at X=0, Y=0, Z=0 in Steve's world
+  - 'Steve:SpawnParticle:EXPLOSION_NORMAL:world:0:0:0:5:1:1:1'
 
 ### StopSound
 - **Action**: Stop sound
 - **Format**: `[PlayerName]:StopSound:[SoundName]`
-- **Description**: Sound list: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+- **Tip**: Use the command to view a list of sounds: **/lce tools listNames sound**
 - **Example**: 'Steve:StopSound:UI_BUTTON_CLICK'
 
 ### SwingMainHand
