@@ -117,6 +117,7 @@ You can view the format and functional description of each placeholder here.
   | block_z | Z-axis block value |
   | pitch | Pitch value |
   | yaw | Yaw value |
+  | world | World name |
   
   | Example | Action |
   |:- |:- |
