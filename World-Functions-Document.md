@@ -162,7 +162,7 @@ Click the function name to view details.
 ### SetGameRule
 - **Action**: Set the given GameRule's new value.
 - **Format**: `[WorldName]:SetGameRule:[GameRule]:[Value]`
-- **Tip**: Use the command to view a list of sounds: **/lce tools listNames gamerule**
+- **Tip**: Use the command to view a list of game rules: **/lce tools listNames gamerule**
 - **Example**: 'world:SetGameRule:KEEP_INVENTORY:true'
 
 ### SetGameRuleValue
