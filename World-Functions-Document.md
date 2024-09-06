@@ -86,7 +86,7 @@ Click the function name to view details.
 
 ### GenerateTree
 - **Action**: Creates a tree at the given Location
-- **Tips**: Tree types: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/TreeType.html
+- **Tips**: Use the command to view a list of tree types: **/lce tools listNames sound**
 - **Format**: `[WorldName]:GenerateTree:[X]:[Y]:[Z]:[TreeType]`
 - **Example**: 'world:GenerateTree:0:0:0:JUNGLE'
 
@@ -97,13 +97,15 @@ Click the function name to view details.
 
 ### PlayEffect
 - **Action**: Plays an effect to all players within a default radius around a given location.
-- **Tips**: [Effect] means sound, particles, etc: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Effect.html
+- **Tips**: 
+  - [Effect] means sound, particles, etc.
+  - Use the command to view a list of effects: **/lce tools listNames effects**
 - **Format**: `[WorldName]:PlayEffect:[X]:[Y]:[Z]:[Effect]:[DataValue]:[Radius]`
 - **Example**: 'world:PlayEffect:0:0:0:CLICK1:1:5'
 
 ### PlaySound
 - **Action**: Play a Sound at the provided Location in the World.
-- **Tips**: Sounds: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+- **Tip**: Use the command to view a list of sounds: **/lce tools listNames sound**
 - **Format**: `[WorldName]:PlaySound:[X]:[Y]:[Z]:[Sound]:[Volume]:[Pitch]`
 - **Example**: 'world:PlaySound:0:0:0:UI_BUTTON_CLICK:1:1'
 
@@ -140,7 +142,7 @@ Click the function name to view details.
 ### SetBiome
 - **Action**: Sets the biome for the given block coordinates
 - **Note**: After the 1.13+MC version, the biome changed to 3-dimensional, and this function may need to re-enter the world to be displayed after executing
-- **Tips**: Biomes: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/block/Biome.html
+- **Tip**: Use the command to view a list of biomes: **/lce tools listNames biome**
 - **Format**: 
   - 1.12 and below: `[WorldName]:SetBiome:[X]:[Z]:[Biome]`
   - 1.13 and above: `[WorldName]:SetBiome:[X]:[Y]:[Z]:[Biome]`
@@ -160,13 +162,12 @@ Click the function name to view details.
 ### SetGameRule
 - **Action**: Set the given GameRule's new value.
 - **Format**: `[WorldName]:SetGameRule:[GameRule]:[Value]`
-- **Tips**: GameRules: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameRule.html
+- **Tip**: Use the command to view a list of sounds: **/lce tools listNames gamerule**
 - **Example**: 'world:SetGameRule:KEEP_INVENTORY:true'
 
 ### SetGameRuleValue
 - **Action**: Set the given GameRule's new value. (1.12.2 and below)
 - **Format**: `[WorldName]:SetGameRule:[GameRule]:[Value]`
-- **Tips**: GameRules: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/GameRule.html
 - **Example**: 'world:SetGameRuleValue:KEEP_INVENTORY:true'
 
 ### SetHardcore
@@ -269,7 +270,7 @@ Click the function name to view details.
 ### SpawnEntity
 - **Action**: Creates a entity at the given Location
 - **Format**: `[WorldName]:SpawnEntity:[X]:[Y]:[Z]:[Entity]`
-- **Tips**: Entity list: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
+- **Tip**: Use the command to view a list of entity types: **/lce tools listNames entitytype**
 - **Example**: 'world:SpawnEntity:0:0:0:ZOMBIE'
 
 ### SpawnFallingBlock
@@ -280,8 +281,8 @@ Click the function name to view details.
 
 ### SpawnParticle
 - **Action**: Spawns the particle (the number of times specified by count) at the target location. The position of each particle will be randomized positively and negatively by the offset parameters on each axis.
-- **Format**: `[WorldName]:SpawnParticle:[Particle]:[X]:[Y]:[Z]:[Amount]:[OffsetX]:[OffsetY]:[OffsetZ]:[DataValue]`
-- **Tips**: Particles: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+- **Format**: `[WorldName]:SpawnParticle:[Particle]:[X]:[Y]:[Z]:[Count]:[OffsetX]:[OffsetY]:[OffsetZ]:[ExtraValue]`
+- **Tip**: Use the command to view a list of particles: **/lce tools listNames particle**
 - **Example**: 
   - 'world:SpawnParticle:EXPLOSION_NORMAL:0:0:0:1'
   - 'world:SpawnParticle:EXPLOSION_NORMAL:0:0:0:5:1:1:1'
