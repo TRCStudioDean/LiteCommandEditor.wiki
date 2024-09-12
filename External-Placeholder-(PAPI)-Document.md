@@ -28,7 +28,7 @@ This feature is based on [**Player Attributes Placeholder**](https://github.com/
 | {player:(Self):inventory_8_amount} | %lce_me:inventory_8_amount% | The amount of the 8th item in self's inventory |
 | {player:(Self):inventory_1_lore_1} | %lce_me:inventory_1_lore_1% | The first line lore of the first item in self's inventory |
 
-### Player Attribute Placeholder Description  
+### World Attribute Placeholder Description  
 This feature is based on [**World Attributes Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/World-Attributes-Placeholder-Document) so these placeholders only need to modify the basic format to be used as PAPI placeholders.  
 **Format**: Change the format of the world attribute placeholder `{world:[WorldName]:[Options...]}` to `%lce_world:[WorldName]:[Options...]%`.  
 **Example**:   
