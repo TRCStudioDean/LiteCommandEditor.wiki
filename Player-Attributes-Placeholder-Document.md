@@ -10,7 +10,7 @@ You can view the format and functional description of each placeholder here.
 - [**Placeholders with special usage**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Player-Attributes-Placeholder-Document#Placeholders-with-special-usage)
 
 ## Placeholders for fixed usage
-| Format | Action |
+| Format | Result |
 |:- |:- |
 | {player:[Name]:name} | Target player's name |
 | {player:[Name]:uuid} | Target player's UUID |
@@ -91,32 +91,32 @@ You can view the format and functional description of each placeholder here.
 
 - **Potion Effects:**
   
-  | Format | Action |
+  | Format | Result |
   |:- |:- |
   | {player:[Name]:active_potion_effects_[Number]_[Options]} | Get a certain parameter for the Nth potion effect on the player status |
   | {player:[Name]:potion_effects_[EffectName]_[Options]} | Get a certain parameter for the specified potion effect on the player status |
   
-  | Option | Action |
+  | Option | Result |
   |:- |:- |
   | amplifier | Potion amplifier |
   | duration | Potion duration |
   | name | Effect name |
   
-  | Example | Action |
+  | Example | Result |
   |:- |:- |
   | {player:Steve:active_potion_effects_1_**duration**} | The **duration** of Steve's first potion effect |
   | {player:Steve:potion_effects_SPEED_**duration**} | The **duration** of the speed potion effect on Steve's status |
 
 - **Location:**
 
-  | Format | Action |
+  | Format | Result |
   |:- |:- |
   | {player:[Name]:location_[Options]} | Get a parameter for the player's current location |
   | {player:[Name]:bed_location_[Options]} | Get a parameter for the player's current bed location |
   | {player:[Name]:bed_spawn_location_[Options]} | Get a parameter for the player's current bed spawn location |
   | {player:[Name]:compass_target_[Options]} | Get a parameter for the player's current compass target |
   
-  | Option | Action |
+  | Option | Result |
   |:- |:- |
   | x | X-axis value |
   | y | Y-axis value |
@@ -128,7 +128,7 @@ You can view the format and functional description of each placeholder here.
   | yaw | Yaw value |
   | world | World name |
   
-  | Example | Action |
+  | Example | Result |
   |:- |:- |
   | {player:Steve:location_**x**} | Get Steve's **X-axis** value |
   | {player:Steve:bed_location_**block_x**} | Get Steve's bed location's **block X-axis** value |
@@ -137,14 +137,14 @@ You can view the format and functional description of each placeholder here.
 
 - **Items:**
 
-  | Format | Action |
+  | Format | Result |
   |:- |:- |
   | {player:[Name]:inventory_[Slot]_[Options]} | Get a certain parameter for the item in the Nth slot of the player's inventory |
   | {player:[Name]:ender_chest_[Slot]_[Options]} | Get a certain parameter for the item in the Nth slot of the player's ender chest |
   
   Explanation: 0-8 is the slot from left to right in the bottom item column; 9-35 is the slot in the item list from top to bottom and from left to right; 36-39 is the slot from the helmet to the boots; 40 is the player's backhand item slot.
   
-  | Option | Action |
+  | Option | Result |
   |:- |:- |
   | amount | Item's amount |
   | durability | Item's durability |
@@ -164,7 +164,7 @@ You can view the format and functional description of each placeholder here.
   | enchantments_level_[Enchantment] | Enchantment level for the specified enchantment |
   | lore_[Line] | Lore text for the specified number of lines |
   
-  | Example | Action |
+  | Example | Result |
   |:- |:- |
   | {player:Steve:inventory_1_amount} | Get the amount of the item in the first slot of Steve's inventory |
   | {player:Steve:inventory_1_type} | Get the ID of the item in the first slot of Steve's inventory |
