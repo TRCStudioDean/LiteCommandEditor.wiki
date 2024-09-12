@@ -10,7 +10,7 @@ You can view the format and functional description of each placeholder here.
 - [**Placeholders with special usage**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/World-Attributes-Placeholder-Document#Placeholders-with-special-usage)
 
 ## Placeholders for fixed usage
-| Format | Action |
+| Format | Result |
 |:- |:- |
 | {world:[Name]:name} | Target world's name |
 | {world:[Name]:can_generate_structures} | Whether the target world can generate structures |
@@ -49,7 +49,7 @@ You can view the format and functional description of each placeholder here.
 | {world:[Name]:thundering} | Whether the target world is thundering |
 
 ## Placeholders with special usage
-| Format | Action |
+| Format | Result |
 |:- |:- |
 | {world:[Name]:game_rule_value_[GameRule]} | The value of the specified GameRule |
 | {world:[Name]:is_game_rule_[GameRule]} | Checks if string is a valid game rule |
@@ -63,29 +63,29 @@ You can view the format and functional description of each placeholder here.
 
 **Chunk Details**:
 
-  | Format | Action |
+  | Format | Result |
   |:- |:- |
   | {world:[Name]:chunk_at_[X]\_[Z]\_[Options] | Gets various parameters of a chunk at a certain location in the target world |
   
-  | Option | Action |
+  | Option | Result |
   |:- |:- |
   | is_force_loaded | Whether the chunk is force loaded |
   | is_loaded | Whether the chunk is loaded |
   | is_slime_chunk | Whether the chunk is slime chunk |
   | contains_[Item] | Checks if the chunk contains a certain block |
   
-  | Example | Action |
+  | Example | Result |
   |:- |:- |
   | {world:world:chunk_at_0_0_**is_slime_chunk**} | Check if the chunk at X=0 and Z=0 in the world "world" is **Slime Chunk** |
   | {world:world:chunk_at_0_0_**contains_GRASS_BLOCK**} | Check if there is a grass block in the chunk at X=0 and Z=0 in the world "world" |
   
 **Block Details**:
 
-  | Format | Action |
+  | Format | Result |
   |:- |:- |
   | {world:[Name]:block_at_[X]\_[Y]\_[Z]_[Options] | Gets the various parameters of a block at a certain location in the target world |
   
-  | Option | Action |
+  | Option | Result |
   |:- |:- |
   | type | Block's type |
   | is_block_indirectly_powered | Checks if the block is being indirectly powered by Redstone |
@@ -96,18 +96,18 @@ You can view the format and functional description of each placeholder here.
   | power | Gets the redstone power being provided to this block |
   | humidity | Gets the humidity of the biome of this block |
   
-  | Example | Action |
+  | Example | Result |
   |:- |:- |
   | {world:world:block_at_0_64_0_**type**} | Get the **type** of block in the world "world" located at X=0, Y=0, Z=0 |
   | {world:world:block_at_0_64_0_**is_empty**} | Check if the block at X=0, Y=0, and Z=0 in the world "world" are **empty** |
   
 **Location Details**:
 
-  | Example | Action |
+  | Example | Result |
   |:- |:- |
   | {world:[Name]:spawn_location_[Options] | Gets various parameters of the spawn location in the target world |
   
-  | Option | Action |
+  | Option | Result |
   |:- |:- |
   | x | X-axis value |
   | y | Y-axis value |
@@ -119,6 +119,6 @@ You can view the format and functional description of each placeholder here.
   | yaw | Yaw value |
   | world | World name |
   
-  | Example | Action |
+  | Example | Result |
   |:- |:- |
   | {world:world:spawn_location_**x**} | Get the X-axis value of the spawn location in the world "world" |
