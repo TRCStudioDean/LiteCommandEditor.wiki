@@ -5,9 +5,9 @@ Basic format of placeholders: %lce_[Options...]%
 You can view the format and functional description of each placeholder here.
 
 # Compass
-- [**Player Attribute Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-PAPI-Document#Player-Attribute-Placeholder-Description)
-- [**World Attribute Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-PAPI-Document#World-Attribute-Placeholder-Description)
-- [**Arithmetic Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-PAPI-Document#Arithmetic-Placeholder-Description)
+- [**Player Attribute Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document#Player-Attribute-Placeholder-Description)
+- [**World Attribute Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document#World-Attribute-Placeholder-Description)
+- [**Arithmetic Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document#Arithmetic-Placeholder-Description)
 
 ### Player Attribute Placeholder Description  
 This feature is based on [**Player Attributes Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Player-Attributes-Placeholder-Document) so these placeholders only need to modify the basic format to be used as PAPI placeholders.  
