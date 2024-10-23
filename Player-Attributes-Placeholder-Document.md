@@ -1,9 +1,7 @@
 # Description
-This is the player attributes placeholder document for this plugin. Based on **BukkitAPI/Minecraft version 1.16.5**, some placeholders may not be effective. (This feature will continue to be expanded and optimized in the future)
-
-For the purpose and explanation of built-in placeholders, please refer to: [**Built in placeholder document**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document)
-
-You can view the format and functional description of each placeholder here.
+This is the player attributes placeholder document for this plugin. Based on **BukkitAPI/Minecraft version 1.16.5**, some placeholders may not be effective. (This feature will continue to be expanded and optimized in the future)  
+For the purpose and explanation of built-in placeholders, please refer to: [**Built in placeholder document**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document)  
+You can view the format and functional description of each placeholder here.  
 
 # Placeholder List
 - [**Placeholders for fixed usage**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Player-Attributes-Placeholder-Document#Placeholders-for-fixed-usage)
