@@ -38,7 +38,7 @@ When a custom command is input or executed, the following preset placeholders wi
 - **Description**: Each command executor setting 'Command-Executor' itself is a main function that can contain countless branch functions for handling various situations of input commands. Functions can be infinitely nested with consistent specifications.
 > Special note: Some settings support both YAML **array format** and **object format**  
 > The options that can be used in this format are as follows:  
-> Function settings: Messages, Broadcast, Commands, Server-Teleport, Reward-Items, Take-Items, Player-Functions, World-Functions 
+> Function settings: Messages, Broadcast, Commands, Server-Teleport, Reward-Items, Take-Items, Player-Functions, World-Functions, Server-Functions
 > Attribute settings: Conditions, Permission  
 > For example, the Messages option can be in the following two formats:  
 ```
@@ -60,6 +60,7 @@ When a custom command is input or executed, the following preset placeholders wi
   - Set placeholders: [`Set-Placeholders`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Set-Placeholders) (Set or remove a placeholder that can be used anywhere)
   - Preset player functions: [`Player-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Player-Functions) (More functions provided by Bukkit API with a specific player as an instance)
   - Preset world function: [`World-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#World-Functions) (More functions provided by Bukkit API with a specific world as an instance)
+  - Preset server function: [`Server-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Server-Functions) (Some server functions provided by Bukkit API)
   - Compound functions: [`Compound-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Compound-Functions) (Put multiple **functions** into a list for execution)
   - Sub-functions: [`Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Sub-Functions) (Use this function as the main function and continue to nest the sub functions further down)
   - *...Comming soon...*
@@ -435,6 +436,29 @@ World-Functions:
 - 'SetDifficulty:world:PEACEFUL' #Set the difficulty of the world "world"(World name) to "Peaceful"
 ```
 
+## Server-Functions
+- **Description**: Some server functions provided by Bukkit API
+- **Format**: `[FunctionName]:[Options]...`
+- **Functions**: [`Click Here`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Server-Functions-Document)
+- **Function Specification**:
+```
+Command-Executor:
+    [FunctionName]:
+        ...Another options...
+        Server-Functions:
+        - ...ServerFunction1...
+        - ...ServerFunction2...
+        - ...ServerFunction3...
+        ...Another options...
+```
+- **Example**:
+```
+Server-Functions:
+- 'Shutdown' #Shut down the server. (Equivalent to /stop)
+- 'SetMotd:&aMy minecraft server' #Set the MOTD of this server to "&aMy minecraft server"
+- 'CreateWorld:TestWorld:{"Environment":"NETHER"}' #Create a new world called TestWorld, the environment is nether.
+```
+
 ## Compound-Functions
 - **Description**: Put multiple functions into a list for execution.
 > Due to the fact that each function can only be executed once in a single function module by default, using compound functions allows the same function to run multiple times in sequence within a function module.
@@ -467,6 +491,7 @@ Command-Executor:
   | SERVER_TELEPORT | Server teleport
   | PLAYER_FUNCTION | Execute player functions
   | WORLD_FUNCTION | Execute world functions
+  | SERVER_FUNCTION | Execute server functions
 - **Example**:
 ```
 Compound-Functions:
@@ -529,6 +554,11 @@ Compound-Functions:
   
 - Type: WORLD_FUNCTION
   World-Function: 'SetDifficutly:world:PEACEFUL'
+- Type: DELAY
+  Delay: 10
+  
+- Type: SERVER_FUNCTION
+  Server-Function: 'BroadcastMessage:This is a broadcast sent using server function'
 - Type: DELAY
   Delay: 10
 ```
@@ -694,6 +724,7 @@ Command-Executor:
   | SERVER_TELEPORT | Server teleport
   | PLAYER_FUNCTIONS | Execute player functions
   | WORLD_FUNCTIONS | Execute world functions
+  | SERVER_FUNCTIONS | Execute server functions
   | COMPOUND_FUNCTION | Compound functions
   | FUNCTION | Sub-functions
 - **Function Specification**:
@@ -713,6 +744,7 @@ Command-Executor:
         - REWARD_ITEM
         - TAKE_ITEM
 		- SERVER_TELEPORT
+        - SERVER_FUNCTIONS
         - PLAYER_FUNCTIONS
         - WORLD_FUNCTIONS
         - COMPOUND_FUNCTION
