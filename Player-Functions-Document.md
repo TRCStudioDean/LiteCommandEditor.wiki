@@ -416,19 +416,19 @@ Click the function name to view details.
 ### SetPlayerListFooter
 - **Action**: Set player list(TAB) footer
 - **Format**: `[PlayerName]:SetPlayerListFooter:[Text]`
-- **Description**: Please use the "\n" symbol for line breaks, use "&" as the color symbol
+- **Description**: Please use the "/n" symbol for line breaks, use "&" as the color symbol
 - **Example**: 'Steve:SetPlayerListFooter:Here is footer'
 
 ### SetPlayerListHeader
 - **Action**: Set player list(TAB) header
 - **Format**: `[PlayerName]:SetPlayerListHeader:[Text]`
-- **Description**: Please use the "\n" symbol for line breaks, use "&" as the color symbol
+- **Description**: Please use the "/n" symbol for line breaks, use "&" as the color symbol
 - **Example**: 'Steve:SetPlayerListHeader:Here is header'
 
 ### SetPlayerListHeaderFooter
 - **Action**: Set player list(TAb) header and footer
 - **Format**: `[PlayerName]:SetPlayerListHeaderFooter:[HeaderText]:[FooterText]`
-- **Description**: Please use the "\n" symbol for line breaks, use "&" as the color symbol
+- **Description**: Please use the "/n" symbol for line breaks, use "&" as the color symbol
 - **Example**: 'Steve:SetPlayerListHeaderFooter:Here is header:Here is footer'
 
 ### SetPlayerListName
