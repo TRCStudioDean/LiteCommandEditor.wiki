@@ -7,6 +7,7 @@ You can view the format and functional description of each placeholder here.
 # Compass
 - [**Player Attribute Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document#Player-Attribute-Placeholder-Description)
 - [**World Attribute Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document#World-Attribute-Placeholder-Description)
+- [**Server Attribute Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document#Server-Attribute-Placeholder-Description)
 - [**Arithmetic Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document#Arithmetic-Placeholder-Description)
 
 ### Player Attribute Placeholder Description  
@@ -39,6 +40,15 @@ This feature is based on [**World Attributes Placeholder**](https://github.com/T
 | {world:[WorldName]:world_type} | %lce_world:[WorldName]:world_type% | Types of target worlds (the end, nether, etc.) |
 | {world:[WorldName]:game_rule_value_keepInventory} | %lce_world:[WorldName]:game_rule_value_keepInventory% | keepInventory game rule value of target world |
 | {world:[WorldName]:chunk_at_0_0_is_slime_chunk} | %lce_world:[WorldName]:chunk_at_0_0_is_slime_chunk% | Is the chunk located at X=0,Z=0 in the target world a slime chunk |
+
+### Server Attribute Placeholder Description  
+This feature is based on [**Server Attributes Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Server-Attributes-Placeholder-Document) so these placeholders only need to modify the basic format to be used as PAPI placeholders.  
+**Format**: Change the format of the server attribute placeholder `{server:[Options...]}` to `%lce_server:[Options...]%`.  
+**Example**:   
+| Original Format | PAPI Format | Result |
+|:- |:- |:- |
+| {server:motd} | %lce_server:motd% | Message that is displayed on the server list. |
+| {server:bukkit_version} | %lce_server:bukkit_version% | Bukkit version that this server is running |
 
 ### Arithmetic Placeholder Description  
 **Format**: `%lce_calculate:[Expression]%`  
