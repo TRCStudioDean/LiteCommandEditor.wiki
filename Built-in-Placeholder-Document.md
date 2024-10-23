@@ -6,6 +6,7 @@ You can view the format and functional description of each placeholder here.
 # Compass
 - [**Player Attributes Placeholder Document**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Player-Attributes-Placeholder-Document)
 - [**World Attributes Placeholder Document**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/World-Attributes-Placeholder-Document)
+- [**Server Attributes Placeholder Document**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Server-Attributes-Placeholder-Document)
 
 **Special placeholders**
 - [**Arithmetic Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Arithmetic-Placeholder)
@@ -92,4 +93,14 @@ Command-Executor:
     'Example2':
         Messages:
         - 'You need to enter a valid world name!'
+```
+
+## Server Attributes Placeholder Example
+```
+Command-Executor:
+    'Example':
+        Messages:
+        - 'Bukkit version: {server:bukkit_version}'
+        - 'Server address: {server:ip}:{server:port}'
+        - 'Online players: {server:online_players}/{server:max_players}'
 ```
