@@ -154,7 +154,7 @@ You can view the format and functional description of each placeholder here.
   | name | Item's name |
   | has_item_meta | Whether the item has ItemMeta |
   | has_custom_model_data | Whether the item has custom model data |
-  | has_display_name" | Whether the item has display name |
+  | has_display_name | Whether the item has display name |
   | has_name | Whether the item has name |
   | has_lore | Whether the item has lore |
   | has_enchants | Whether the item has enchants |
