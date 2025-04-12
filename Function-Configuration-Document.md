@@ -37,43 +37,49 @@ When a custom command is input or executed, the following preset placeholders wi
     | Command Block Minecart | CommandBlockMinecart
 </details>
 
-# Command Executor Function
-- **Description**: Each command executor setting 'Command-Executor' itself is a main function that can contain countless branch functions for handling various situations of input commands. Functions can be infinitely nested with consistent specifications.
-> Special note: Some settings support both YAML **array format** and **object format**  
-> The options that can be used in this format are as follows:  
-> Function settings: Messages, Broadcast, Commands, Server-Teleport, Reward-Items, Take-Items, Player-Functions, World-Functions, Server-Functions
-> Attribute settings: Conditions, Permission  
-> For example, the Messages option can be in the following two formats:  
+# Command Executor Function  
+**Description**: Each command executor setting 'Command-Executor' itself is a main function that can contain countless branch functions for handling various situations of input commands. Functions can be infinitely nested with consistent specifications.  
+<details> 
+<summary><strong>Special Note <- Click Here</strong></summary>
+
+Some settings support both YAML **array format** and **object format**  
+The options that can be used in this format are as follows:  
+Function settings: Messages, Broadcast, Commands, Server-Teleport, Reward-Items, Take-Items, Player-Functions, World-Functions, Server-Functions
+Attribute settings: Conditions, Permission  
+For example, the Messages option can be in the following two formats:  
 ```
    Messages: 'Hello World'
    Messages:
    - 'Hello World1'
    - 'Hello World2'
 ```
-- **Functions**: (Click to view)
-  - Send messages: [`Messages`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Messages)
-  - Broadcast: [`Broadcast`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Broadcast)
-  - Execute other commands: [`Commands`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Commands)
-  - Reward items: [`Reward-Items`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Reward-Items)
-  - Take items: [`Take-Items`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Take-Items)
-  - Server teleport: [`Server-Teleport`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Server-Teleport)
-  - Send titles: [`Titles`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Titles) (Can only be used by players)
-  - Send action-bars: [`Action-Bars`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Action-Bars) (Can only be used by players)
-  - Play sounds: [`Sounds`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Sounds) (Can only be used by players)
-  - Set placeholders: [`Set-Placeholders`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Set-Placeholders) (Set or remove a placeholder that can be used anywhere)
-  - Preset player functions: [`Player-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Player-Functions) (More functions provided by Bukkit API with a specific player as an instance)
-  - Preset world function: [`World-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#World-Functions) (More functions provided by Bukkit API with a specific world as an instance)
-  - Preset server function: [`Server-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Server-Functions) (Some server functions provided by Bukkit API)
-  - Compound functions: [`Compound-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Compound-Functions) (Put multiple **functions** into a list for execution)
-  - Sub-functions: [`Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Sub-Functions) (Use this function as the main function and continue to nest the sub functions further down)
-  - *...Comming soon...*
-- **Attributes**: (Click to view)
-  - Function permission: [`Permission`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Permission)
-  - Function conditions: [`Conditions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Conditions)
-  - Break out of a Functions block: [`Break`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Break)
-  - Function priority: [`Priority`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Priority)
-  - Function execution sequence: [`Sequence`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Sequence)
-- **Basic Setting Specification**:
+</details>
+
+**Functions**: (Click to view)  
+- Send messages: [`Messages`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Messages)
+- Broadcast: [`Broadcast`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Broadcast)
+- Execute other commands: [`Commands`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Commands)
+- Reward items: [`Reward-Items`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Reward-Items)
+- Take items: [`Take-Items`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Take-Items)
+- Server teleport: [`Server-Teleport`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Server-Teleport)
+- Send titles: [`Titles`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Titles) (Can only be used by players)
+- Send action-bars: [`Action-Bars`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Action-Bars) (Can only be used by players)
+- Play sounds: [`Sounds`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Sounds) (Can only be used by players)
+- Set placeholders: [`Set-Placeholders`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Set-Placeholders) (Set or remove a placeholder that can be used anywhere)
+- Preset player functions: [`Player-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Player-Functions) (More functions provided by Bukkit API with a specific player as an instance)
+- Preset world function: [`World-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#World-Functions) (More functions provided by Bukkit API with a specific world as an instance)
+- Preset server function: [`Server-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Server-Functions) (Some server functions provided by Bukkit API)
+- Compound functions: [`Compound-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Compound-Functions) (Put multiple **functions** into a list for execution)
+- Sub-functions: [`Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Sub-Functions) (Use this function as the main function and continue to nest the sub functions further down)
+- *...Comming soon...*
+**Attributes**: (Click to view)  
+- Function permission: [`Permission`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Permission)
+- Function conditions: [`Conditions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Conditions)
+- Break out of a Functions block: [`Break`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Break)
+- Function priority: [`Priority`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Priority)
+- Function execution sequence: [`Sequence`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Sequence)  
+
+**Basic Setting Specification**:  
 ```
 Command-Executor:
     [FunctionName1]:
@@ -83,28 +89,34 @@ Command-Executor:
     ...
 ```
 
-# TAB Completer Function
-- **Description**: Each TAB Completer setting 'Tab Completer' itself is a main function that can contain countless branch functions, used to recognize the commands already entered in the current command line/chat bar, and return automatically filled content. It will return the merged results of all its recipes as the auto fill content after executing all functions. Functions can be infinitely nested with consistent specifications.
-> Special note: Some settings support both YAML **array format** and **object format**  
-> The options that can be used in this format are as follows:  
-> Function settings: Recipes, Exceptions  
-> Attribute settings: Conditions, Permission  
-> For example, the Recipes option can be in the following two formats:  
+# TAB Completer Function  
+<details> 
+<summary><strong>Special Note <- Click Here</strong></summary>
+
+**Description**: Each TAB Completer setting 'Tab Completer' itself is a main function that can contain countless branch functions, used to recognize the commands already entered in the current command line/chat bar, and return automatically filled content. It will return the merged results of all its recipes as the auto fill content after executing all functions. Functions can be infinitely nested with consistent specifications.  
+Special note: Some settings support both YAML **array format** and **object format**  
+The options that can be used in this format are as follows:  
+Function settings: Recipes, Exceptions  
+Attribute settings: Conditions, Permission  
+For example, the Recipes option can be in the following two formats:  
 ```
    Recipes: 'HelloWorld'
    Recipes:
    - 'HelloWorld1'
    - 'HelloWorld2'
 ```
-- **Functions**: (Click to view)
-  - Recipes of TAB result: [`Recipes`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Recipes)
-  - Exceptions of recipes [`Exceptions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Exceptions) 
-  - Sub-functions [`Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Functions) 
-- **Attributes**: (Click to view)
-  - Function permission: [`Permission`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Permission)
-  - Break out of a Functions block: [`Break`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Break)
-  - Function conditions: [`Conditions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Conditions)
-- **Basic Setting Specification**:
+</details>
+
+**Functions**: (Click to view)  
+- Recipes of TAB result: [`Recipes`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Recipes)
+- Exceptions of recipes [`Exceptions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Exceptions) 
+- Sub-functions [`Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Functions) 
+**Attributes**: (Click to view)  
+- Function permission: [`Permission`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Permission)
+- Break out of a Functions block: [`Break`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Break)
+- Function conditions: [`Conditions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Conditions)  
+
+**Basic Setting Specification**:  
 ```
 Tab-Completer:
     [FunctionName1]:
