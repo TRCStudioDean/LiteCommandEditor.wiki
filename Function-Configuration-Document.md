@@ -91,10 +91,10 @@ Command-Executor:
 ```
 
 # TAB Completer Function  
+**Description**: Each TAB Completer setting 'Tab Completer' itself is a main function that can contain countless branch functions, used to recognize the commands already entered in the current command line/chat bar, and return automatically filled content. It will return the merged results of all its recipes as the auto fill content after executing all functions. Functions can be infinitely nested with consistent specifications.  
 <details> 
 <summary><strong>Special Note <- Click Here</strong></summary>
 
-**Description**: Each TAB Completer setting 'Tab Completer' itself is a main function that can contain countless branch functions, used to recognize the commands already entered in the current command line/chat bar, and return automatically filled content. It will return the merged results of all its recipes as the auto fill content after executing all functions. Functions can be infinitely nested with consistent specifications.  
 Special note: Some settings support both YAML **array format** and **object format**  
 The options that can be used in this format are as follows:  
 Function settings: Recipes, Exceptions  
