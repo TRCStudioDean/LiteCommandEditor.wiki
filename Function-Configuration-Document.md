@@ -72,6 +72,7 @@ For example, the Messages option can be in the following two formats:
 - Compound functions: [`Compound-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Compound-Functions) (Put multiple **functions** into a list for execution)
 - Sub-functions: [`Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Sub-Functions) (Use this function as the main function and continue to nest the sub functions further down)
 - *...Comming soon...*
+
 **Attributes**: (Click to view)  
 - Function permission: [`Permission`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Permission)
 - Function conditions: [`Conditions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Conditions)
@@ -111,6 +112,7 @@ For example, the Recipes option can be in the following two formats:
 - Recipes of TAB result: [`Recipes`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Recipes)
 - Exceptions of recipes [`Exceptions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Exceptions) 
 - Sub-functions [`Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Functions) 
+
 **Attributes**: (Click to view)  
 - Function permission: [`Permission`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Permission)
 - Break out of a Functions block: [`Break`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Break)
@@ -256,7 +258,7 @@ Action-Bars:
 - **Description**: The sounds sent to the command executor (must be a player) when running this function.
 > According to the specifications set for a sound, multiple sounds can be sent in a top-down order.  
 > If there is no delay between sounds, multiple sounds will repeat and the same sound will increase the volume.
-- **Sound list**: [`Click Here`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html)
+- **Sound list**: Use the command to view a list of sounds: **/lce tools listNames sound**
 - **Function Specification**:
 ```
 Command-Executor:
@@ -304,7 +306,7 @@ Sounds:
   -  Usage: "/litecommandeditor itemcollection create" can add the item in hand to ItemCollection with a specified name.
 > Note: For versions below 1.12.2, due to some items having special values, [ItemID] can be written as **[ItemID-SpecialValue]**.  
 > For example, the **Golden Apple** and the **Enchanted Golden Apple** are both GOLDEN_APPLE, but the regular Golden Apple has a special value of 0 and the enchanted Golden Apple has a special value of 1.
-- **Item IDs**: [`Click Here`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+- **Item IDs**: Use the command to view a list of items: **/lce tools listNames item**
 - **Function Specification**:
 ```
 Command-Executor:
@@ -335,7 +337,7 @@ Reward-Items:
   -  Usage: "/litecommandeditor itemcollection create" can add the item in hand to ItemCollection with a specified name.
 > Note: For versions below 1.12.2, due to some items having special values, [ItemID] can be written as **[ItemID-SpecialValue]**.  
 > For example, the **Golden Apple** and the **Enchanted Golden Apple** are both GOLDEN_APPLE, but the regular Golden Apple has a special value of 0 and the enchanted Golden Apple has a special value of 1.
-- **Item IDs**: [`Click Here`](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
+- **Item IDs**: Use the command to view a list of items: **/lce tools listNames item**
 - **Function Specification**:
 ```
 Command-Executor:
@@ -402,7 +404,7 @@ Command-Executor:
 - **Example**:
 ```
 Set-Placeholders:
-- 'example_1': 'tesst' #Refers to setting a placeholder named {example_1} with the value of "test".
+- 'example_1': 'test' #Refers to setting a placeholder named {example_1} with the value of "test".
 - 'example_2': '[Sender] {sender}' #{sender} will be replaced to sender's name. Therefore, the value of {example_2} will be replaced with "Sender [SenderName]" when using placeholder.
 - 'example_1': null #Delete a placeholder named {example_1}
 ```
