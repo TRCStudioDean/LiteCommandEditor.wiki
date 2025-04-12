@@ -7,7 +7,9 @@ You can view the options and setting specifications that can be set for each fun
 - [**Command Executor Function**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Command-Executor-Function)
 - [**TAB Completer Function**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#TAB-Completer-Function)
 
-## Preset Placeholders
+<details> 
+<summary><strong>Preset Placeholders (Important) <- Click Here</strong></summary>
+
 When a custom command is input or executed, the following preset placeholders will be generated:
 - `{length}`: will be replaced with the length of the current command's subcommand array, which is how many subcommands there are currently.
     Example: Assuming this is a command named "/test", when entering or executing "/test subcmd1 subcmd2", "{length}" will be replaced with "2".
@@ -33,6 +35,7 @@ When a custom command is input or executed, the following preset placeholders wi
     | Player | Player
     | Command Block | CommandBlock
     | Command Block Minecart | CommandBlockMinecart
+</details>
 
 # Command Executor Function
 - **Description**: Each command executor setting 'Command-Executor' itself is a main function that can contain countless branch functions for handling various situations of input commands. Functions can be infinitely nested with consistent specifications.
