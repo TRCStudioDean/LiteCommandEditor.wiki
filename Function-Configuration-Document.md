@@ -45,6 +45,29 @@ When a custom command is input or executed, the following preset placeholders wi
     | "/test subcmd1" | [1] = subcmd1
     | "/test subcmd1 subcmd2" | [1] = subcmd1, [2] = subcmd2
 	</details> 
+- `[Sub-Commands(Scope Link)]`: Fill in the number range(integer) of ONE or MORE sub commands, which will be replaced with the content of the sub command link with the specified number.  
+    <details>  
+    <summary><strong>Click Here To View Details</strong></summary>
+	
+    | Format | Linked Sub Commands Text
+    |:- |:-
+    | [Start-End] | Starting from a certain number and ending at a certain number.
+    | [Start-] | Starting from a certain number and ending at the last number.
+    | [-End] | Starting from the first number and ending at a certain number.
+    | [-] | All subcommands. (equivalent to placeholders {arguments})
+    | [Number/Range, Number/Range, ...] | Compound expression, separated by ",". Front to back.  
+    
+    **Example**: Assuming this is a command named "/test", when entering or executing "/test subcmd1 subcmd2 subcmd3 subcmd4 subcmd5":
+    | Placeholder | Result
+    |:- |:-
+    | [2-4] | "subcmd2 subcmd3 subcmd4"
+    | [3-] | "subcmd3 subcmd4 subcmd5"
+    | [-2] | "subcmd1 subcmd2"
+    | [-] | "subcmd1 subcmd2 subcmd3 subcmd4 subcmd5"
+    | [1,3,5] | "subcmd1 subcmd3 subcmd5"
+    | [1-3,2-4] | "subcmd1 subcmd2 subcmd3 subcmd2 subcmd3 subcmd4"
+    | [-2,1,4-,2-3] | "subcmd1 subcmd2 subcmd1 subcmd4 subcmd5 subcmd2 subcmd3"
+    </details> 
 
 # Command Executor Function  
 **Description**: Each command executor setting 'Command-Executor' itself is a main function that can contain countless branch functions for handling various situations of input commands. Functions can be infinitely nested with consistent specifications.  
