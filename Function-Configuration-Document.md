@@ -7,35 +7,44 @@ You can view the options and setting specifications that can be set for each fun
 - [**Command Executor Function**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Command-Executor-Function)
 - [**TAB Completer Function**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#TAB-Completer-Function)
 
-<details> 
-<summary><strong>Preset Placeholders (Important) <- Click Here</strong></summary>
-
+# Preset Placeholders
 When a custom command is input or executed, the following preset placeholders will be generated:
-- `{length}`: will be replaced with the length of the current command's subcommand array, which is how many subcommands there are currently.
-    Example: Assuming this is a command named "/test", when entering or executing "/test subcmd1 subcmd2", "{length}" will be replaced with "2".
-    | Executing/Entering Command | Placeholder Result
-    |:- |:-
-    | "/test" | {length} = 0
-    | "/test subcmd1" | {length} = 1
-    | "/test subcmd1 subcmd2" | {length} = 2
-- `[Number]`: will be replaced with the content of the subcommand at the specified position.
-    Example: Assuming this is a command named "/test", when entering or executing "/test subcmd1 subcmd2", "[1]" will be replaced with "subcmd1", "[2]" will be replaced with "subcmd2".
-    If you only enter "/test" and there are no subcommands, using a placeholder like "[1]" will not take effect.
-    | Executing/Entering Command | Placeholder Result
-    |:- |:-
-    | "/test subcmd1" | [1] = subcmd1
-    | "/test subcmd1 subcmd2" | [1] = subcmd1, [2] = subcmd2
 - `{main_command}`: will be replaced with the current executing main command (when multiple aliases are set for the main command, this placeholder can be used to distinguish which main command was executed)
 - `{time_millis}`: will be replaced with the current system millisecond time
 - `{sender}`: will be replaced with the name of the command executor (if console, it is "CONSOLE")
 - `{sender_type}`: will be replaced with the name of sender type.
+    <details>  
+    <summary><strong>Click Here To View Details</strong></summary>
+	
     | Sender Type | Placeholder Result
     |:- |:-
     | Server Terminal/Console | Console
     | Player | Player
     | Command Block | CommandBlock
     | Command Block Minecart | CommandBlockMinecart
-</details>
+	</details> 
+- `{length}`: will be replaced with the length of the current command's subcommand array, which is how many subcommands there are currently.
+    <details>  
+    <summary><strong>Click Here To View Details</strong></summary>
+	
+    Example: Assuming this is a command named "/test", when entering or executing "/test subcmd1 subcmd2", "{length}" will be replaced with "2".
+    | Executing/Entering Command | Placeholder Result
+    |:- |:-
+    | "/test" | {length} = 0
+    | "/test subcmd1" | {length} = 1
+    | "/test subcmd1 subcmd2" | {length} = 2
+	</details> 
+- `[Sub-Command(Number)]`: will be replaced with the content of the subcommand at the specified number.
+    <details>  
+    <summary><strong>Click Here To View Details</strong></summary>
+	
+    Example: Assuming this is a command named "/test", when entering or executing "/test subcmd1 subcmd2", "[1]" will be replaced with "subcmd1", "[2]" will be replaced with "subcmd2".
+    If you only enter "/test" and there are no subcommands, using a placeholder like "[1]" will not take effect.
+    | Executing/Entering Command | Placeholder Result
+    |:- |:-
+    | "/test subcmd1" | [1] = subcmd1
+    | "/test subcmd1 subcmd2" | [1] = subcmd1, [2] = subcmd2
+	</details> 
 
 # Command Executor Function  
 **Description**: Each command executor setting 'Command-Executor' itself is a main function that can contain countless branch functions for handling various situations of input commands. Functions can be infinitely nested with consistent specifications.  
