@@ -1,9 +1,11 @@
 # Description
-This is a document explaining the use of built-in placeholders in plugin,
-They can be used in plugin language settings, custom command configuration files, and support **placeholder nesting** (i.e., placeholders are included in the placeholder)
-You can view the format and functional description of each placeholder here.
+This is a document explaining the use of built-in placeholders in plugin,  
+They can be used in custom command configuration settings and support **placeholder nesting** (i.e., placeholders are included in the placeholder)  
+If you want to use the built-in placeholder replacement function of this plugin in other places (or other plugins), you can do it by: [**External Placeholder (PAPI)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-PAPI-Document)
 
 # Compass
+**Multi functional placeholders/custom placeholders**
+- [**Custom Command Preset Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Preset-Placeholders)
 - [**Player Attributes Placeholder Document**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Player-Attributes-Placeholder-Document)
 - [**World Attributes Placeholder Document**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/World-Attributes-Placeholder-Document)
 - [**Server Attributes Placeholder Document**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Server-Attributes-Placeholder-Document)
@@ -11,12 +13,13 @@ You can view the format and functional description of each placeholder here.
 **Special placeholders**
 - [**Arithmetic Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Arithmetic-Placeholder)
 - [**Colourless Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Colourless-Placeholder)
+- [**Raw Content Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Raw-Content-Placeholder)
 
-### Arithmetic Placeholder
-- **Format**: `{calculate:[Expression]}`
-- **Action**: Used to calculate the specified expression and replace the placeholder. (Supports parenthesis operation, it is recommended to nest it with other placeholders)
-- **Note**: If there is an error in the arithmetic expression, the placeholder will not be replaced.
-- **Example**:
+### Arithmetic Placeholder  
+**Format**: `{calculate:[Expression]}`  
+**Action**: Used to calculate the specified expression and replace the placeholder. (Supports parenthesis operation, it is recommended to nest it with other placeholders)  
+**Note**: If there is an error in the arithmetic expression, the placeholder will not be replaced.  
+**Example**:  
 ```
 Command-Executor:
     'Example1':
@@ -39,16 +42,30 @@ Command-Executor:
         - 'Please enter an arithmetic expression!'
 ```
 
-### Colourless Placeholder
-- **Format**: `{colourless:[Text]}`
-- **Action**: If the content in `[Text]` contains color symbols or hexadecimal color expressions, they will not undergo staining.
-- **Example**:
+### Colourless Placeholder  
+**Format**: `{colourless:[Text]}`  
+**Action**: If the content in `[Text]` contains color symbols or hexadecimal color expressions, they will not undergo staining.   
+**Notice**: In each line of the message, the placeholder will only be fully replaced once. (which means that the writing of {colourless:{colourless:...}} is invalid)  
+**Example**:  
 ```
 Command-Executor:
     'Example1':
         Messages:
         - '{colourless:&aThis is an colourless article}'
         - '&aThis is an colored article'
+```
+
+### Raw Content Placeholder 
+**Format**: `{raw:[Text]}`  
+**Action**: If the content in `[Text]` contains placeholders of other '{...}' format types, they will not be replaced.  
+**Notice**: In each line of the message, the placeholder will only be fully replaced once. (which means that the writing of {raw:{raw:...}} is invalid)  
+**Example**:  
+```
+Command-Executor:
+    'Example1':
+        Messages:
+        - '{raw:Server Name: {server:name}} (Unable to display)'
+        - 'Server Name: {server:name}'
 ```
 
 ## Player Attributes Placeholder Example
