@@ -3,7 +3,8 @@ This is some preset conditions for the 'Conditions' option in the function, writ
 **Preset condition** only pre wraps some of the original functions in the Bukkit API. Filling in the matching parameters can return a Boolean result (true/false), which can be used for function condition filtering.  
 
 ### Special note
-By default, **all spaces in conditional expressions will be removed**. If the expression requires spaces, please wrap the string in double quotes **""**.  
+By default, **all spaces in condition expressions will be removed**. If the expression requires spaces, please wrap the string in double quotes **""**.  
+If the expression already contains double quotes **"** , you can escape it by adding a back slash **\\** in front to avoid recognizing the special symbol. (For example \\" )  
 Example:  
 - Hello World! -> HelloWorld!
 - Hello "The World"! -> HelloThe World!
