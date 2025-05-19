@@ -3,7 +3,9 @@ This is some player instance functions based on the BukkitAPI, written based on 
 Here's a brief explanation: This type of function is abbreviated as **preset function**, which only provides preset packaging for some original functions in the Bukkit API. It can specify the effective player and may include more detailed parameter settings. 
 Some preset functions have specialized presets in the command executor settings, such as sending messages, executing commands, etc.
 
-**Basic Format**: `[PlayerName]:[FunctionName]:[Options]...`
+**Basic Format**: `[PlayerName]:[FunctionName]:[Options]...`  
+
+If the expression already contains a colon **:** , you can escape it by adding a back slash **\\** in front to avoid recognizing the segment symbol. (For example \\: )  
 
 ### Supplementary explanation
 In this document, all options for [Item] can be either the Item ID or the item name in the Item Collection. 
