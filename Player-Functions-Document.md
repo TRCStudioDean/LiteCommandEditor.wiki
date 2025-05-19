@@ -8,9 +8,9 @@ Some preset functions have specialized presets in the command executor settings,
 If the expression already contains a colon **:** , you can escape it by adding a back slash **\\** in front to avoid recognizing the segment symbol. (For example \\: )  
 
 ### Supplementary explanation
-In this document, all options for [Item] can be either the Item ID or the item name in the Item Collection. 
-In addition, versions below 1.12.2 have special values for some items. 
-For example, the Golden Apple and the Enchanted Golden Apple are both GOLDEN_APPLE, but if the special value of the regular Golden Apple is 0 and the special value of the Enchanted Golden Apple is 1, then [Item] can be written as [ItemID-SpecialValue].
+In this document, all options for [Item] can be either the Item ID or the item name in the Item Collection.  
+In addition, versions below 1.12.2 have special values for some items.  
+For example, the Golden Apple and the Enchanted Golden Apple are both GOLDEN_APPLE, but if the special value of the regular Golden Apple is 0 and the special value of the Enchanted Golden Apple is 1, then [Item] can be written as [ItemID-SpecialValue].  
 
 ---
 
