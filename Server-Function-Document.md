@@ -2,7 +2,9 @@
 This is some world instance functions based on the BukkitAPI, written based on **BukkitAPI/Minecraft 1.16.5**, so some properties may not be effective (this feature will continue to be expanded and optimized in the future)  
 Here's a brief explanation: This type of function is abbreviated as **preset function**, which only provides preset packaging for some original functions in the Bukkit API.  
 
-**Basic Format**: `[FunctionName]:[Options]...`
+**Basic Format**: `[FunctionName]:[Options]...`  
+
+If the expression already contains a colon **:** , you can escape it by adding a back slash **\\** in front to avoid recognizing the segment symbol. (For example \\: )  
 
 # Preset Functions
 Click the function name to view details.
