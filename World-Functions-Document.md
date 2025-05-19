@@ -2,12 +2,14 @@
 This is some world instance functions based on the BukkitAPI, written based on **BukkitAPI/Minecraft 1.16.5**, so some properties may not be effective (this feature will continue to be expanded and optimized in the future)
 Here's a brief explanation: This type of function is abbreviated as **preset function**, which only provides preset packaging for some original functions in the Bukkit API. It can specify the effective world and may include more detailed parameter settings. 
 
-**Basic Format**: `[WorldName]:[FunctionName]:[Options]...`
+**Basic Format**: `[WorldName]:[FunctionName]:[Options]...`  
+
+If the expression already contains a colon **:** , you can escape it by adding a back slash **\\** in front to avoid recognizing the segment symbol. (For example \\: )  
 
 ### Supplementary explanation
-In this document, all options for [Item] can be either the Item ID or the item name in the Item Collection. 
-In addition, versions below 1.12.2 have special values for some items. 
-For example, the Golden Apple and the Enchanted Golden Apple are both GOLDEN_APPLE, but if the special value of the regular Golden Apple is 0 and the special value of the Enchanted Golden Apple is 1, then [Item] can be written as [ItemID-SpecialValue].
+In this document, all options for [Item] can be either the Item ID or the item name in the Item Collection.  
+In addition, versions below 1.12.2 have special values for some items.  
+For example, the Golden Apple and the Enchanted Golden Apple are both GOLDEN_APPLE, but if the special value of the regular Golden Apple is 0 and the special value of the Enchanted Golden Apple is 1, then [Item] can be written as [ItemID-SpecialValue].  
 
 ---
 
