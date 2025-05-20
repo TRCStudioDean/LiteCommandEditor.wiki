@@ -703,7 +703,7 @@ Tab-Completer: {}
 ## Break
 
 *This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*
-- **Description**: After running the current function, no other functions after it will be executed
+- **Description**: Will other functions not be executed after running the current function.  
 > Note: As all functions under the same function module will be executed in top-down order, if this option is enabled, the current function module will stop after executing the current function. Mainly used in conjunction with the 'Conditions' setting.
 - **Format**: `Break: [true/false]`
 - **Function Specification**:
