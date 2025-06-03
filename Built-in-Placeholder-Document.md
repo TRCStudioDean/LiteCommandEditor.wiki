@@ -18,7 +18,7 @@ If you want to use the built-in placeholder replacement function of this plugin 
 
 ## Configurator Placeholder
 *Please ensure that the specified configuration table is loaded, otherwise no replacement will be made*  
-About configurator: [**Configurator Document**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document)  
+About configurator: [**Configurator Document**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Configurator-Document)  
 | Format | Action |
 |:- |:- |
 | `{[TableName]:[Path]}` | Replace with the value corresponding to the specified path
