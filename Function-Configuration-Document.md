@@ -15,40 +15,40 @@ When a custom command is input or executed, the following preset placeholders wi
 - `{sender_type}`: will be replaced with the name of sender type.
     <details>  
     <summary><strong>Click Here To View Details</strong></summary>
-	
+    
     | Sender Type | Placeholder Result
     |:- |:-
     | Server Terminal/Console | Console
     | Player | Player
     | Command Block | CommandBlock
     | Command Block Minecart | CommandBlockMinecart
-	</details> 
+    </details> 
 - `{length}`: will be replaced with the length of the current command's subcommand array, which is how many subcommands there are currently.
     <details>  
     <summary><strong>Click Here To View Details</strong></summary>
-	
+    
     Example: Assuming this is a command named "/test", when entering or executing "/test subcmd1 subcmd2", "{length}" will be replaced with "2".
     | Executing/Entering Command | Placeholder Result
     |:- |:-
     | "/test" | {length} = 0
     | "/test subcmd1" | {length} = 1
     | "/test subcmd1 subcmd2" | {length} = 2
-	</details> 
+    </details> 
 - `[Sub-Command(Number)]`: will be replaced with the content of the subcommand at the specified number.
     <details>  
     <summary><strong>Click Here To View Details</strong></summary>
-	
+    
     Example: Assuming this is a command named "/test", when entering or executing "/test subcmd1 subcmd2", "[1]" will be replaced with "subcmd1", "[2]" will be replaced with "subcmd2".
     If you only enter "/test" and there are no subcommands, using a placeholder like "[1]" will not take effect.
     | Executing/Entering Command | Placeholder Result
     |:- |:-
     | "/test subcmd1" | [1] = subcmd1
     | "/test subcmd1 subcmd2" | [1] = subcmd1, [2] = subcmd2
-	</details> 
+    </details> 
 - `[Sub-Commands(Scope Link)]`: Fill in the number range(integer) of ONE or MORE sub commands, which will be replaced with the content of the sub command link with the specified number.  
     <details>  
     <summary><strong>Click Here To View Details</strong></summary>
-	
+    
     | Format | Linked Sub Commands Text
     |:- |:-
     | [Start-End] | Starting from a certain number and ending at a certain number.
@@ -98,6 +98,7 @@ For example, the Messages option can be in the following two formats:
 - Send action-bars: [`Action-Bars`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Action-Bars) (Can only be used by players)
 - Play sounds: [`Sounds`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Sounds) (Can only be used by players)
 - Set placeholders: [`Set-Placeholders`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Set-Placeholders) (Set or remove a placeholder that can be used anywhere)
+- Configurator: [`Configurator`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Configurator) (Management of configuration tables, as well as saving to and loading from files)
 - Preset player functions: [`Player-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Player-Functions) (More functions provided by Bukkit API with a specific player as an instance)
 - Preset world function: [`World-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#World-Functions) (More functions provided by Bukkit API with a specific world as an instance)
 - Preset server function: [`Server-Functions`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Server-Functions) (Some server functions provided by Bukkit API)
@@ -163,8 +164,8 @@ Tab-Completer:
 ---
 
 ## Messages
-- **Description**: The messages to be sent when running this function.
-- **Example**:
+**Description**: The messages to be sent when running this function.  
+**Example**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -175,8 +176,8 @@ Command-Executor:
 ```
 
 ## Broadcast
-- **Description**: The broadcast to be sent when running this function.
-- **Example**:
+**Description**: The broadcast to be sent when running this function.  
+**Example**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -187,10 +188,11 @@ Command-Executor:
 ```
 
 ## Commands
-- **Description**: Other commands to be executed when running this function.
-- **Format**: [ExecutionType]:[Command]
-> "ExecutionType" can be "op", "server", or no write.
-- **Example**:
+**Description**: Other commands to be executed when running this function.  
+**Format**: [ExecutionType]:[Command]  
+> "ExecutionType" can be "op", "server", or no write.  
+
+**Example**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -203,9 +205,10 @@ Command-Executor:
 ```
 
 ## Titles
-- **Description**: The title message sent to the command executor (must be a player) when running this function.
-> According to the specifications set for a single title, multiple title messages can be sent in a top-down order.
-- **Function Specification**:
+**Description**: The title message sent to the command executor (must be a player) when running this function.  
+> According to the specifications set for a single title, multiple title messages can be sent in a top-down order.  
+
+**Function Specification**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -216,7 +219,8 @@ Command-Executor:
           - ...Title3...
         ...Another options...
 ```
-- **Title Specification**:
+
+**Title Specification**:  
 ```
 Titles:
   #The following are the specifications for setting the title message. 
@@ -229,7 +233,8 @@ Titles:
     Stay: 5.0 #Stay time (Unit: second)
     Fade-Out: 1.0 #Fade out time (Unit: second)
 ```
-- **Example**:
+
+**Example**:  
 ```
 Titles:
   - Title: '&aTitle1'
@@ -250,9 +255,10 @@ Titles:
 ```
 
 ## Action Bars
-- **Description**: The action-bar message sent to the command executor (must be a player) when running this function.
-> According to the specifications set for a single action-bar, multiple action-bars can be sent in a top-down order.
-- **Function Specification**:
+**Description**: The action-bar message sent to the command executor (must be a player) when running this function.  
+> According to the specifications set for a single action-bar, multiple action-bars can be sent in a top-down order.  
+
+**Function Specification**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -263,7 +269,8 @@ Command-Executor:
           - ...ActionBar3...
         ...Another options...
 ```
-- **Action-Bars Specification**:
+
+**Action-Bars Specification**:  
 ```
 Action-Bars:
   #The following are the specifications for setting the action-bar message. 
@@ -271,7 +278,8 @@ Action-Bars:
   - Text: '&dThis is a example text.'
     Delay: 4 #Delay time (Unit: tick, controlled by Config.yml 'Tick-Delay')
 ```
-- **Example**:
+
+**Example**:  
 ```
 Action-Bars:
   - Text: '&aActionBar1'
@@ -287,11 +295,12 @@ Action-Bars:
 ```
 
 ## Sounds
-- **Description**: The sounds sent to the command executor (must be a player) when running this function.
+**Description**: The sounds sent to the command executor (must be a player) when running this function.  
 > According to the specifications set for a sound, multiple sounds can be sent in a top-down order.  
-> If there is no delay between sounds, multiple sounds will repeat and the same sound will increase the volume.
-- **Sound list**: Use the command to view a list of sounds: **/lce tools listNames sound**
-- **Function Specification**:
+> If there is no delay between sounds, multiple sounds will repeat and the same sound will increase the volume.  
+
+**Sound list**: Use the command to view a list of sounds: **/lce tools listNames sound**  
+**Function Specification**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -302,7 +311,8 @@ Command-Executor:
           - ...Sound3...
         ...Another options...
 ```
-- **Sound Specification**:
+
+**Sound Specification**:  
 ```
 Sounds:
   #The following are the specifications for setting the sound. 
@@ -314,7 +324,8 @@ Sounds:
     Volume: 1.0 
     Broadcast: false #Can everyone hear it.
 ```
-- **Example**:
+
+**Example**:  
 ```
 Sounds:
   - Sound: ENTITY_EXPERIENCE_ORB_PICKUP
@@ -330,16 +341,17 @@ Sounds:
 ```
 
 ## Reward Items
-- **Description**: When running this function, reward the command executor (must be a player) or other players with items.
-- **Format**: `[ItemID]` or `[ItemID]:[Amount]` or `[ItemID]:[Amount]:[TargetPlayer]`
-  - `[ItemID]` can be the ID of an item or **the name of an item in the ItemCollection**.
-  - `[Amount]` [Amount] can be a range value, generate a random number within a range in the format of [minimum-maximum]. For example, [1-32] refers to randomly giving 1 to 32 items.
-  - `[TargetPlayer]` can be a placeholder that is replaced with the player's name when the function executed.
-  -  Usage: "/litecommandeditor itemcollection create" can add the item in hand to ItemCollection with a specified name.
+**Description**: When running this function, reward the command executor (must be a player) or other players with items.  
+**Format**: `[ItemID]` or `[ItemID]:[Amount]` or `[ItemID]:[Amount]:[TargetPlayer]`  
+- `[ItemID]` can be the ID of an item or **the name of an item in the ItemCollection**.
+- `[Amount]` [Amount] can be a range value, generate a random number within a range in the format of [minimum-maximum]. For example, [1-32] refers to randomly giving 1 to 32 items.
+- `[TargetPlayer]` can be a placeholder that is replaced with the player's name when the function executed.
+-  Usage: "/litecommandeditor itemcollection create" can add the item in hand to ItemCollection with a specified name.
 > Note: For versions below 1.12.2, due to some items having special values, [ItemID] can be written as **[ItemID-SpecialValue]**.  
-> For example, the **Golden Apple** and the **Enchanted Golden Apple** are both GOLDEN_APPLE, but the regular Golden Apple has a special value of 0 and the enchanted Golden Apple has a special value of 1.
-- **Item IDs**: Use the command to view a list of items: **/lce tools listNames item**
-- **Function Specification**:
+> For example, the **Golden Apple** and the **Enchanted Golden Apple** are both GOLDEN_APPLE, but the regular Golden Apple has a special value of 0 and the enchanted Golden Apple has a special value of 1.  
+
+**Item IDs**: Use the command to view a list of items: **/lce tools listNames item**  
+**Function Specification**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -350,7 +362,8 @@ Command-Executor:
           - ...Item3...
         ...Another options...
 ```
-- **Example**:
+
+**Example**:  
 ```
 Reward-Items:
   - 'DIAMOND' #Give 1 diamond to the command sender
@@ -361,16 +374,17 @@ Reward-Items:
 ```
 
 ## Take Items
-- **Description**: When running this function, take items from the command executor (must be a player) or other players.
-- **Format**: `[ItemID]` or `[ItemID]:[Amount]` or `[ItemID]:[Amount]:[TargetPlayer]`
-  - `[ItemID]` can be the ID of an item or **the name of an item in the ItemCollection**.
-  - `[Amount]` [Amount] can be a range value, generate a random number within a range in the format of [minimum-maximum]. For example, [1-32] refers to randomly giving 1 to 32 items.
-  - `[TargetPlayer]` can be a placeholder that is replaced with the player's name when the function executed.
-  -  Usage: "/litecommandeditor itemcollection create" can add the item in hand to ItemCollection with a specified name.
+**Description**: When running this function, take items from the command executor (must be a player) or other players.  
+**Format**: `[ItemID]` or `[ItemID]:[Amount]` or `[ItemID]:[Amount]:[TargetPlayer]`  
+- `[ItemID]` can be the ID of an item or **the name of an item in the ItemCollection**.
+- `[Amount]` [Amount] can be a range value, generate a random number within a range in the format of [minimum-maximum]. For example, [1-32] refers to randomly giving 1 to 32 items.
+- `[TargetPlayer]` can be a placeholder that is replaced with the player's name when the function executed.
+-  Usage: "/litecommandeditor itemcollection create" can add the item in hand to ItemCollection with a specified name.
 > Note: For versions below 1.12.2, due to some items having special values, [ItemID] can be written as **[ItemID-SpecialValue]**.  
-> For example, the **Golden Apple** and the **Enchanted Golden Apple** are both GOLDEN_APPLE, but the regular Golden Apple has a special value of 0 and the enchanted Golden Apple has a special value of 1.
-- **Item IDs**: Use the command to view a list of items: **/lce tools listNames item**
-- **Function Specification**:
+> For example, the **Golden Apple** and the **Enchanted Golden Apple** are both GOLDEN_APPLE, but the regular Golden Apple has a special value of 0 and the enchanted Golden Apple has a special value of 1.  
+
+**Item IDs**: Use the command to view a list of items: **/lce tools listNames item**  
+**Function Specification**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -381,7 +395,8 @@ Command-Executor:
           - ...Item3...
         ...Another options...
 ```
-- **Example**:
+
+**Example**:  
 ```
 Take-Items:
   - 'DIAMOND' #Take 1 diamond from the command sender
@@ -392,11 +407,12 @@ Take-Items:
 ```
 
 ## Server Teleport
-- **Description**: When running this function, transmitted the command executor (must be a player) or other players to another server.
-- **Format**: `[ServerName]` or `[ServerName]:[TargetPlayer]`
+**Description**: When running this function, transmitted the command executor (must be a player) or other players to another server.  
+**Format**: `[ServerName]` or `[ServerName]:[TargetPlayer]`  
 > can be the name of an online player, or "[all]" meaning all online players.  
-> Note: The current server must be in a BungeCord or Velocity proxy environment for this function to take effect
-- **Function Specification**:
+> Note: The current server must be in a BungeCord or Velocity proxy environment for this function to take effect  
+
+**Function Specification**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -405,7 +421,8 @@ Command-Executor:
           - ...Server1...
         ...Another options...
 ```
-- **Example**:
+
+**Example**:  
 ```
 Server-Teleport:
   - 'Lobby' #Transfer the command executor to the Lobby server
@@ -415,14 +432,15 @@ Server-Teleport:
 ```
 
 ## Set-Placeholders
-- **Description**: Set or remove a placeholder.
-> The placeholders here can be used anywhere and will not be cleared after the command execution is completed.
-- **Format**: Set: `[Key]:[Value]` | Remove: `[Key]:null`
-  - [Key] is the name of the placeholder, for example, if you set a key name called example, then the placeholder name is {example}
-  - [Value] is the content of a placeholder, which can be another placeholder that will be automatically replaced with the corresponding content of this article when used.
-  - [Key] and [Value] can both use other placeholders. However, note that the placeholders in [Key] are replaced when set, while [Value] is replaced only when the placeholder are in use.
-  - Note: You can use **"HasPlaceholder:[KeyName]"** in the **Conditions** settings to determine if a key name with the specified name exists in the current placeholder list.
-- **Function Specification**:
+**Description**: Set or remove a placeholder.  
+> The placeholders here can be used anywhere and will not be cleared after the command execution is completed.  
+
+**Format**: Set: `[Key]:[Value]` | Remove: `[Key]:null`  
+- [Key] is the name of the placeholder, for example, if you set a key name called example, then the placeholder name is {example}
+- [Value] is the content of a placeholder, which can be another placeholder that will be automatically replaced with the corresponding content of this article when used.
+- [Key] and [Value] can both use other placeholders. However, note that the placeholders in [Key] are replaced when set, while [Value] is replaced only when the placeholder are in use.
+- Note: You can use **"HasPlaceholder:[KeyName]"** in the **Conditions** settings to determine if a key name with the specified name exists in the current placeholder list.  
+**Function Specification**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -433,7 +451,8 @@ Command-Executor:
         - [Key3]:[Value] 
         ...Another options...
 ```
-- **Example**:
+
+**Example**:  
 ```
 Set-Placeholders:
 - 'example_1': 'test' #Refers to setting a placeholder named {example_1} with the value of "test".
@@ -441,11 +460,34 @@ Set-Placeholders:
 - 'example_1': null #Delete a placeholder named {example_1}
 ```
 
+## Configurator
+**Description**: The configurator allows users to freely create new configuration tables and perform operations such as adding, deleting, and modifying them, and supports converting them into configuration files to save locally and reading data from locally  
+**Format**: [`Click Here`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Configurator-Document)  
+**Function Specification**:  
+```
+Command-Executor:
+    [FunctionName]:
+        ...Another options...
+        Configurator:
+        - ...Opera1...
+        - ...Opera2...
+        - ...Opera3...
+        ...Another options...
+```
+
+**Example**:  
+```
+Configurator:
+- 'Create:Example' #Create a configuration table named Example
+- 'Use:Example:Set:Path1.Path2:Value' #Set a value "Value" in the path "Path1.Path2" of the Example configuration table
+- 'Save:Example:YAML:plugins/LiteCommandEditor/Example.yml' #Save the configuration table Example in YAML format to the local file plugins/LiteCommandEditor/Example.yml
+```
+
 ## Player-Functions
-- **Description**: More functions provided by Bukkit API with a specific player as an instance.
-- **Format**: `[FunctionName]:[Player]:[Options]...`
-- **Functions**: [`Click Here`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Player-Functions-Document)
-- **Function Specification**:
+**Description**: More functions provided by Bukkit API with a specific player as an instance.  
+**Format**: `[FunctionName]:[Player]:[Options]...`  
+**Functions**: [`Click Here`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Player-Functions-Document)  
+**Function Specification**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -456,7 +498,8 @@ Command-Executor:
         - ...PlayerFunction3...
         ...Another options...
 ```
-- **Example**:
+
+**Example**:  
 ```
 Player-Functions:
 - 'SetAllowFlight:{sender}:true' #Set the flight mode of the command executor (if a player) to on.
@@ -464,10 +507,10 @@ Player-Functions:
 ```
 
 ## World-Functions
-- **Description**: More functions provided by Bukkit API with a specific world as an instance.
-- **Format**: `[FunctionName]:[WorldName]:[Options]...`
-- **Functions**: [`Click Here`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/World-Functions-Document)
-- **Function Specification**:
+**Description**: More functions provided by Bukkit API with a specific world as an instance.  
+**Format**: `[FunctionName]:[WorldName]:[Options]...`  
+**Functions**: [`Click Here`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/World-Functions-Document)  
+**Function Specification**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -478,7 +521,8 @@ Command-Executor:
         - ...WorldFunction3...
         ...Another options...
 ```
-- **Example**:
+
+**Example**:  
 ```
 World-Functions:
 - 'SetSpawnLocation:world:0:0:0' #Set the spawn location of the world "world"(World name) at positions x=0, y=0, and z=0
@@ -486,10 +530,10 @@ World-Functions:
 ```
 
 ## Server-Functions
-- **Description**: Some server functions provided by Bukkit API
-- **Format**: `[FunctionName]:[Options]...`
-- **Functions**: [`Click Here`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Server-Functions-Document)
-- **Function Specification**:
+**Description**: Some server functions provided by Bukkit API  
+**Format**: `[FunctionName]:[Options]...`  
+**Functions**: [`Click Here`](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Server-Functions-Document)  
+**Function Specification**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -500,7 +544,8 @@ Command-Executor:
         - ...ServerFunction3...
         ...Another options...
 ```
-- **Example**:
+
+**Example**:  
 ```
 Server-Functions:
 - 'Shutdown' #Shut down the server. (Equivalent to /stop)
@@ -509,9 +554,10 @@ Server-Functions:
 ```
 
 ## Compound-Functions
-- **Description**: Put multiple functions into a list for execution.
-> Due to the fact that each function can only be executed once in a single function module by default, using compound functions allows the same function to run multiple times in sequence within a function module.
-- **Function Specification**:
+**Description**: Put multiple functions into a list for execution.  
+> Due to the fact that each function can only be executed once in a single function module by default, using compound functions allows the same function to run multiple times in sequence within a function module.  
+
+**Function Specification**:  
 ```
 Command-Executor:
     [FunctionName]:
@@ -525,10 +571,10 @@ Command-Executor:
           ...Another options...
         ...Another options...
 ```
-- **Function Types**:
+**Function Types**:  
   | Type | Action
   |:-|:-
-  | Delay | Delay time (Unit: tick, controlled by Config.yml 'Tick-Delay')
+  | DELAY | Delay time (Unit: tick, controlled by Config.yml 'Tick-Delay')
   | MESSAGE | Send messages
   | BROADCAST | Broadcast
   | COMMAND | Execute other commands
@@ -538,10 +584,12 @@ Command-Executor:
   | REWARD_ITEM | Reward items
   | TAKE_ITEM | Take items
   | SERVER_TELEPORT | Server teleport
+  | CONFIGURATOR | Configurator operations
   | PLAYER_FUNCTION | Execute player functions
   | WORLD_FUNCTION | Execute world functions
-  | SERVER_FUNCTION | Execute server functions
-- **Example**:
+  | SERVER_FUNCTION | Execute server functions  
+
+**Example**:  
 ```
 Compound-Functions:
 - Type: MESSAGE
@@ -596,6 +644,11 @@ Compound-Functions:
 - Type: DELAY
   Delay: 10
   
+- Type: CONFIGURATOR
+  Configurator: 'Load:File:Example:plugins/LiteCommandEditor/Example.yml'
+- Type: DELAY
+  Delay: 10
+  
 - Type: PLAYER_FUNCTION
   Player-Function: 'Chat:{sender}:This is a example text.'
 - Type: DELAY
@@ -612,11 +665,10 @@ Compound-Functions:
   Delay: 10
 ```
 
-## Sub-Functions
-
-*This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*
-- **Description**: Using this function as the parent function, continue to nest the sub-functions further down.
-- **Function Specification / Example**:
+## Sub-Functions  
+*This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*  
+**Description**: Using this function as the parent function, continue to nest the sub-functions further down.  
+**Function Specification**:  
 ```
 #First layer function:
 Command-Executor:
@@ -646,7 +698,8 @@ Command-Executor:
 #Same format as above
 Tab-Completer: {}
 ```
-- **Example**:
+
+**Example**:  
 ```
 #Assuming this is a command called "/test"
 #First layer function:
@@ -684,12 +737,11 @@ Tab-Completer: {}
 
 ---
 
-## Permission
-
-*This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*
-- **Description**: The permission required for the command executor to execute this function.
-- **Format**: `Permission: [Permission/Permission List]`
-- **Function Specification**:
+## Permission  
+*This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*  
+**Description**: The permission required for the command executor to execute this function.  
+**Format**: `Permission: [Permission/Permission List]`  
+**Function Specification**:  
 ```
 Command-Executor:
     'Function1':
@@ -700,13 +752,13 @@ Command-Executor:
 Tab-Completer: {}
 ```
 
-## Break
+## Break  
+*This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*  
+**Description**: Will other functions not be executed after running the current function.  
+> Note: As all functions under the same function module will be executed in top-down order, if this option is enabled, the current function module will stop after executing the current function. Mainly used in conjunction with the 'Conditions' setting.  
 
-*This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*
-- **Description**: Will other functions not be executed after running the current function.  
-> Note: As all functions under the same function module will be executed in top-down order, if this option is enabled, the current function module will stop after executing the current function. Mainly used in conjunction with the 'Conditions' setting.
-- **Format**: `Break: [true/false]`
-- **Function Specification**:
+**Format**: `Break: [true/false]`  
+**Function Specification**:  
 ```
 Command-Executor:
     #Assuming the name of this command is "/test"
@@ -726,13 +778,14 @@ Tab-Completer: {}
 ```
 
 ## Priority
-- **Description**: Priority used to adjust the execution sequence of function module.
+**Description**: Priority used to adjust the execution sequence of function module.  
 > The default priority value for all functions is 0. When the priority of functions under the same module is the same, a top-down priority will be taken.  
-> On the contrary, the higher the priority value, the earlier the execution sequence.
-- **Format**: `Priority: [Number]` (Must be a integer)
-- **Function Specification**:
+> On the contrary, the higher the priority value, the earlier the execution sequence.  
 
-In the current settings, the sequence of function execution is 1. "Function1", 2. "Function2", 3. "Function3"
+**Format**: `Priority: [Number]` (Must be a integer)  
+**Function Specification**:  
+
+In the current settings, the sequence of function execution is 1. "Function1", 2. "Function2", 3. "Function3"  
 ```
 Command-Executor:
     'Function1':
@@ -742,7 +795,8 @@ Command-Executor:
     'Function3':
         ...Another options...
 ```
-In the current settings, the sequence of function execution is 1. "Function3", 2. "Function2", 3. "Function1"
+
+In the current settings, the sequence of function execution is 1. "Function3", 2. "Function2", 3. "Function1"  
 ```
 Command-Executor:
     'Function1':
@@ -757,33 +811,35 @@ Command-Executor:
 ```
 
 ## Sequence
-- **Description**: Adjust the sequence of functions in the module.
-- **Types**:
-  | Type | Function
-  |:-|:-
-  | SET_PLACEHOLDERS | Set placeholders
-  | MESSAGE | Send messages
-  | BROADCAST | Broadcast
-  | COMMAND | Execute other commands
-  | TITLE | Send title messages
-  | ACTIONBAR | Send action-bars
-  | SOUND | Play sounds
-  | REWARD_ITEM | Reward items
-  | TAKE_ITEM | Take items
-  | SERVER_TELEPORT | Server teleport
-  | PLAYER_FUNCTIONS | Execute player functions
-  | WORLD_FUNCTIONS | Execute world functions
-  | SERVER_FUNCTIONS | Execute server functions
-  | COMPOUND_FUNCTION | Compound functions
-  | FUNCTION | Sub-functions
-- **Function Specification**:
+**Description**: Adjust the sequence of functions in the module.  
+**Types**:  
+| Type | Function
+|:-|:-
+| SET_PLACEHOLDERS | Set placeholders
+| CONFIGURATOR | Configurator operations
+| MESSAGE | Send messages
+| BROADCAST | Broadcast
+| COMMAND | Execute other commands
+| TITLE | Send title messages
+| ACTIONBAR | Send action-bars
+| SOUND | Play sounds
+| REWARD_ITEM | Reward items
+| TAKE_ITEM | Take items
+| SERVER_TELEPORT | Server teleport
+| PLAYER_FUNCTIONS | Execute player functions
+| WORLD_FUNCTIONS | Execute world functions
+| SERVER_FUNCTIONS | Execute server functions
+| COMPOUND_FUNCTION | Compound functions
+| FUNCTION | Sub-functions
 
-When this option is not set, the default function execution sequence of the plugin is consistent with the following settings:
+**Function Specification**:  
+When this option is not set, the default function execution sequence of the plugin is consistent with the following settings:  
 ```
 Command-Executor:
     'Function':
         Sequence:
         - SET_PLACEHOLDERS
+        - CONFIGURATOR
         - MESSAGE
         - BROADCAST
         - COMMAND
@@ -792,7 +848,7 @@ Command-Executor:
         - SOUND
         - REWARD_ITEM
         - TAKE_ITEM
-		- SERVER_TELEPORT
+        - SERVER_TELEPORT
         - SERVER_FUNCTIONS
         - PLAYER_FUNCTIONS
         - WORLD_FUNCTIONS
@@ -800,7 +856,8 @@ Command-Executor:
         - FUNCTION
         ...Another options...
 ```
-When this option is set, the execution sequence of functions within the module will follow the sequence of this list (note that if the corresponding function name is not filled in, even if the function exists, it will not execute!)
+
+When this option is set, the execution sequence of functions within the module will follow the sequence of this list (note that if the corresponding function name is not filled in, even if the function exists, it will not execute!)  
 ```
 Command-Executor:
     #After set
@@ -820,27 +877,27 @@ Command-Executor:
         - 'This is the broadcast of function 2, which will be broadcasted after sending the message.'
 ```
 
-## Conditions
-
-*This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*
-- **Description**: The conditions that need to be met while executing this function.
-- **Important**: [Preset Placeholders](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Preset-Placeholders)
-- **Special note**: By default, all spaces in conditional expressions will be removed. If the expression requires spaces, please wrap the string in double quotes.  
+## Conditions  
+*This option can be used in both Command-Executor and TAB-Completer, with consistent formatting*  
+**Description**: The conditions that need to be met while executing this function.  
+**Important**: [Preset Placeholders](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Preset-Placeholders)  
+**Special note**: By default, all spaces in conditional expressions will be removed. If the expression requires spaces, please wrap the string in double quotes.  
   Example:  
-  - Hello World! -> HelloWorld!
-  - Hello "The World"! -> HelloThe World!
-- **Condition List**: (Click to view details)
-  | Action | Condition Name
-  |:-|:-
-  | Comparison object | [Comparison](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Comparison-object)
-  | Has items | [HasItem](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Has-items)
-  | Number attributes | [Number](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Number-attributes)
-  | Has permissions | [Permission](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Has-permissions)
-  | Has placeholders | [HasPlaceholder](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Has-placeholders)
-  | Regular expression matcher | [Matcher](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#regular-expression-matcher)
-  | Player attributes | [Player](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Player-attributes)  [Document](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Preset-Player-Conditions-Decument)
-  | World attributes | [World](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#World-attributes)  [Document](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Preset-World-Conditions-Decument)
-- **Function Specification**:
+  - Hello World! -> HelloWorld!  
+  - Hello "The World"! -> HelloThe World!  
+**Condition List**: (Click to view details)  
+| Action | Condition Name
+|:-|:-
+| Comparison object | [Comparison](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Comparison-object)
+| Has items | [HasItem](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Has-items)
+| Number attributes | [Number](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Number-attributes)
+| Has permissions | [Permission](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Has-permissions)
+| Has placeholders | [HasPlaceholder](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Has-placeholders)
+| Regular expression matcher | [Matcher](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#regular-expression-matcher)
+| Player attributes | [Player](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Player-attributes)  [Document](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Preset-Player-Conditions-Decument)
+| World attributes | [World](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#World-attributes)  [Document](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Preset-World-Conditions-Decument)  
+
+**Function Specification**:
 ```
 Command-Executor:
     'Function1':
@@ -858,26 +915,29 @@ Tab-Completer:
         - ...Condition3...
         ...Another options...
 ```
-- **List of logical operation symbols**:  
-  In single line condition setting, multiple conditions can be set and logical operation symbols can be used between them to define their correlation.   
-  If multiple line conditions are set, it is equivalent to a logical AND, meaning that the function can only be executed if all multiple line conditions are true.  
-  | Symbol | Action
-  |:-|:-
-  | && | True when the conditions on both sides are true
-  | \\|\\| | True when one of the conditions on both sides is true
-- **List of logical judgement symbols**:  
-  In a single condition, logical judgment symbols can be used to determine the relationship between two objects.  
-  | Symbol | Action
-  |:-|:- 
-  | > | Determine if the number on the left is greater than the number on the right
-  | < | Determine if the number on the left is smaller than the number on the right
-  | >= | Determine if the number on the left is greater than or equal to the number on the right
-  | <= | Determine if the number on the left is smaller than or equal to the number on the right
-  | == | Check if the text on both sides is the same (ignore capitalization, if it is a number, check if the numbers are equal)
-  | != | Check if the text on both sides is different (ignore capitalization, if it is a number, check if the numbers are unequal)
-  | === | Check if the text on both sides is exactly the same (if it is a number, check if the numbers are equal)
-  | !== | Check if the text on both sides is not exactly the same (if it is a number, check if the numbers are unequal)
-- **Example**:
+
+**List of logical operation symbols**:  
+In single line condition setting, multiple conditions can be set and logical operation symbols can be used between them to define their correlation.   
+If multiple line conditions are set, it is equivalent to a logical AND, meaning that the function can only be executed if all multiple line conditions are true.  
+| Symbol | Action
+|:-|:-
+| && | True when the conditions on both sides are true
+| \\|\\| | True when one of the conditions on both sides is true  
+
+**List of logical judgement symbols**:  
+In a single condition, logical judgment symbols can be used to determine the relationship between two objects.  
+| Symbol | Action
+|:-|:- 
+| > | Determine if the number on the left is greater than the number on the right
+| < | Determine if the number on the left is smaller than the number on the right
+| >= | Determine if the number on the left is greater than or equal to the number on the right
+| <= | Determine if the number on the left is smaller than or equal to the number on the right
+| == | Check if the text on both sides is the same (ignore capitalization, if it is a number, check if the numbers are equal)
+| != | Check if the text on both sides is different (ignore capitalization, if it is a number, check if the numbers are unequal)
+| === | Check if the text on both sides is exactly the same (if it is a number, check if the numbers are equal)
+| !== | Check if the text on both sides is not exactly the same (if it is a number, check if the numbers are unequal)  
+
+**Examples**:
 
 ### Comparison objects
 ```
@@ -988,14 +1048,15 @@ Conditions:
 ```
 
 ## Recipes 
-- **Description**: Recipes of TAB result
-- **Preset recipes**:
-  - Text: `'[Text]'` (It can be fixed text or a placeholder)
-  - Online player list: `'players:[all/RegularExpression]'` ([all] refers to returning the names of all online players)
-  - Item IDs: `'items:[all/RegularExpression]'` ([all] refers to returning the names of all Item IDs)
-  - Sound IDs: `'sounds:[all/RegularExpression]'` ([all] refers to returning the names of all Sound IDs)
-  - Inherit the recipe of the specified command: `'command:[Command]` (Copy the TAB content of the specified command)
-- **Function Specification**:
+**Description**: Recipes of TAB result  
+**Preset recipes**:  
+- Text: `'[Text]'` (It can be fixed text or a placeholder)
+- Online player list: `'players:[all/RegularExpression]'` ([all] refers to returning the names of all online players)
+- Item IDs: `'items:[all/RegularExpression]'` ([all] refers to returning the names of all Item IDs)
+- Sound IDs: `'sounds:[all/RegularExpression]'` ([all] refers to returning the names of all Sound IDs)
+- Inherit the recipe of the specified command: `'command:[Command]` (Copy the TAB content of the specified command)
+
+**Function Specification**:  
 ```
 Tab-Completer:
     '[Function1]':
@@ -1004,7 +1065,8 @@ Tab-Completer:
         - ...Content2...
         - ...Content3...
 ```
-- **Example**:
+
+**Example**:  
 ```
 #The following content will appear in the TAB list after merging when the command executor enters the command
 Recipes:
@@ -1020,8 +1082,8 @@ Recipes:
 ```
 
 ## Exceptions of recipes
-- **Description**: Delete the specified content in the recipes
-- **Function Specification**:
+**Description**: Delete the specified content in the recipes  
+**Function Specification**:  
 ```
 Tab-Completer:
     '[Function1]':
@@ -1030,7 +1092,8 @@ Tab-Completer:
         - ...Content2...
         - ...Content3...
 ```
-- **Example**:
+
+**Example**:  
 ```
 #Assuming that the recipes settings include the following contents
 Recipes:
