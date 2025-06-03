@@ -1,7 +1,7 @@
 # Description
 This is a document explaining the use of built-in placeholders in plugin,  
 They can be used in custom command configuration settings and support **placeholder nesting** (i.e., placeholders are included in the placeholder)  
-If you want to use the built-in placeholder replacement function of this plugin in other places (or other plugins), you can do it by: [**External Placeholder (PAPI)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-PAPI-Document)
+If you want to use the built-in placeholder replacement function of this plugin in other places (or other plugins), you can do it by: [**External Placeholder (PAPI)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document)
 
 # Compass
 **Multi functional placeholders/custom placeholders**
