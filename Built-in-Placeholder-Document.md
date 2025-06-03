@@ -1,7 +1,7 @@
 # Description
 This is a document explaining the use of built-in placeholders in plugin,  
 They can be used in custom command configuration settings and support **placeholder nesting** (i.e., placeholders are included in the placeholder)  
-If you want to use the built-in placeholder replacement function of this plugin in other places (or other plugins), you can do it by: [**External Placeholder (PAPI)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document)
+If you want to use the built-in placeholder replacement function of this plugin in other places (or other plugins), you can do it by: [**External Placeholder (PAPI)**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-PAPI-Document)
 
 # Compass
 **Multi functional placeholders/custom placeholders**
@@ -11,11 +11,43 @@ If you want to use the built-in placeholder replacement function of this plugin 
 - [**Server Attributes Placeholder Document**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Server-Attributes-Placeholder-Document)
 
 **Special placeholders**
+- [**Configurator Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Configurator-Placeholder)
 - [**Arithmetic Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Arithmetic-Placeholder)
 - [**Colourless Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Colourless-Placeholder)
 - [**Raw Content Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Raw-Content-Placeholder)
 
-### Arithmetic Placeholder  
+## Configurator Placeholder
+*Please ensure that the specified configuration table is loaded, otherwise no replacement will be made*  
+About configurator: [**Configurator Document**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document)  
+| Format | Action |
+|:- |:- |
+| `{[TableName]:[Path]}` | Replace with the value corresponding to the specified path
+| `{[TableName]:[Path]:[Index]}` | Replace with the Nth element in the list corresponding to the specified path
+| `{[TableName]_jsondata}` | Replace with JSON text of configuration table
+
+**Note**: If the value of the specified path is a list, the value of the Nth element in the list can be obtained based on [Index]  
+**Example**:  
+*If the configuration table looks like this (YAML format)*   
+```yaml
+#Table name: Test
+ExampleValue:
+    Section1: 'Birthday'
+    Section2: 20150811
+    Section3: true
+    List:
+    - '1th'
+    - '2th'
+    - '3th'
+```
+*The following is the effect of placeholder replacement*   
+| Format | Result |
+|:- |:- |
+| {Test:ExampleValue.Section1} | Birthday
+| {Test:ExampleValue.Section2} | 20150811
+| {Test:ExampleValue.List:2} | 2th
+| {Test_jsondata} | {"ExampleValue": {"Section3": true,"Section1": "Birthday","Section2": 20150811,"List": ["1th","2th","3th"]}}
+
+## Arithmetic Placeholder  
 **Format**: `{calculate:[Expression]}`  
 **Action**: Used to calculate the specified expression and replace the placeholder. (Supports parenthesis operation, it is recommended to nest it with other placeholders)  
 **Note**: If there is an error in the arithmetic expression, the placeholder will not be replaced.  
@@ -42,7 +74,7 @@ Command-Executor:
         - 'Please enter an arithmetic expression!'
 ```
 
-### Colourless Placeholder  
+## Colourless Placeholder  
 **Format**: `{colourless:[Text]}`  
 **Action**: If the content in `[Text]` contains color symbols or hexadecimal color expressions, they will not undergo staining.   
 **Notice**: In each line of the message, the placeholder will only be fully replaced once. (which means that the writing of {colourless:{colourless:...}} is invalid)  
@@ -55,7 +87,7 @@ Command-Executor:
         - '&aThis is an colored article'
 ```
 
-### Raw Content Placeholder 
+## Raw Content Placeholder 
 **Format**: `{raw:[Text]}`  
 **Action**: If the content in `[Text]` contains placeholders of other '{...}' format types, they will not be replaced.  
 **Notice**: In each line of the message, the placeholder will only be fully replaced once. (which means that the writing of {raw:{raw:...}} is invalid)  
