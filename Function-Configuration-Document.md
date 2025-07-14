@@ -890,7 +890,7 @@ Command-Executor:
 
 | Action | Condition Name
 |:-|:-
-| Comparison object | [Comparison](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Comparison-object)
+| Comparison objects | [Comparison](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Comparison-objects)
 | Has items | [HasItem](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Has-items)
 | Number attributes | [Number](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Number-attributes)
 | Has permissions | [Permission](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Has-permissions)
