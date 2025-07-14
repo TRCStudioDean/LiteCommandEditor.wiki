@@ -885,7 +885,9 @@ Command-Executor:
   Example:  
   - Hello World! -> HelloWorld!  
   - Hello "The World"! -> HelloThe World!  
+
 **Condition List**: (Click to view details)  
+
 | Action | Condition Name
 |:-|:-
 | Comparison object | [Comparison](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Function-Configuration-Document#Comparison-object)
