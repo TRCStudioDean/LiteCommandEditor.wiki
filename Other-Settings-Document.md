@@ -10,7 +10,7 @@ you can view a list of these settings and detailed setting specifications here.
 - **Description**: Used to set JSON Components, using corresponding placeholders in various settings in this article can make them the corresponding JSON components.
 The JSON components set here will also be added to the plugin's JSON component list, meaning you can use this command to configure the JSON components set in the file anywhere.
 - **Specification**: 
-```
+```yaml
 #Note that component names cannot be duplicated!
 JSON-Components:
     [Component1]:
@@ -20,7 +20,7 @@ JSON-Components:
   ...
 ```
 - **Format**:
-```
+```yaml
 [ComponentName]:
     Placeholder: '[PlaceholderName]'
     Text: '[DisplayText]'
@@ -46,7 +46,7 @@ JSON-Components:
         Value: '/[ExampleCommand]'
 ```
 - **Example**:
-```
+```yaml
 JSON-Components:
     'Help':
         Placeholder: '%litecommandeditor_command_help%'
@@ -65,7 +65,7 @@ JSON-Components:
 - **Description**: This option is used to manually create items with special parameters, making it convenient to directly use the NBT and other data of the item in the custom command configuration file.
 Meanwhile, the command `/litecommandeditor itemcollection` can also be used to serialize and save items in the game directly under this setting.
 - **Specification**:
-```
+```yaml
 #Basic setting specifications: (Note that item names cannot be duplicated!)
 Item-Collection:
     [Item1]:
@@ -75,7 +75,7 @@ Item-Collection:
   ...
 ```
 - **Format**:
-```
+```yaml
 [ItemName]:
     #Item's ID (Required)
     Item: [ID]
@@ -99,6 +99,8 @@ Item-Collection:
     Unbreakable: [true/false]
     #Custom model data (Optional)
     Custom-Model-Data: [Number]
+    #Item model (Optional)
+    Item-Model: [Name] or [NamespacedKey]:[Name]
     #Item's head owner (Optional)
     #If this is a skull, you can fill in the name of its owner here
     Head-Owner: [PlayerName] 
@@ -107,7 +109,7 @@ Item-Collection:
     Head-Textures: [Base64Value] 
 ```
 - **Example**:
-```
+```yaml
 Item-Collection:
     'Example':
         Item: DIAMOND
@@ -121,6 +123,7 @@ Item-Collection:
         - HIDE_UNBREAKABLE
         Unbreakable: true
         Custom-Model-Data: 1
+        Item-Model: minecraft:test
     'Head':
         Item: PLAYER_HEAD
         Head-Owner: Steve
