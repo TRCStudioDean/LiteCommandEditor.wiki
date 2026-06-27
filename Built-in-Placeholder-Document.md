@@ -14,6 +14,7 @@ If you want to use the built-in placeholder replacement function of this plugin 
 - [**Configurator Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Configurator-Placeholder)
 - [**Arithmetic Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Arithmetic-Placeholder)
 - [**Colourless Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Colourless-Placeholder)
+- [**PAPI Parse Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#PAPI-Parse-Placeholder)
 - [**Raw Content Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Raw-Content-Placeholder)
 
 ## Configurator Placeholder
@@ -85,6 +86,18 @@ Command-Executor:
         Messages:
         - '{colourless:&aThis is an colourless article}'
         - '&aThis is an colored article'
+```
+
+## PAPI Parse Placeholder 
+**Format**: `{papi:[PlayerName]:[PAPIs_Placeholder]}`  
+**Action**: Parsing PAPI placeholders as specified players  
+**Notice**: When the player does not exist, this placeholder will not be replaced  
+**Example**:  
+```
+Command-Executor:
+    'Example1':
+        Messages:
+        - '{papi:Notch:%player_name%}' # Resolve placeholder %playr_name% as player Notch
 ```
 
 ## Raw Content Placeholder 
