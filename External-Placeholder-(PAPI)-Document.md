@@ -10,6 +10,7 @@ You can view the format and functional description of each placeholder here.
 - [**Server Attribute Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document#Server-Attribute-Placeholder-Description)
 - [**Arithmetic Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document#Arithmetic-Placeholder-Description)
 - [**Configurator Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document#Configurator-Placeholder-Description)
+- [**Random Number Placeholder Description**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/External-Placeholder-(PAPI)-Document#Random-Number-Placeholder-Description)
 
 ## Player Attribute Placeholder Description  
 This feature is based on [**Player Attributes Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Player-Attributes-Placeholder-Document) so these placeholders only need to modify the basic format to be used as PAPI placeholders.  
@@ -86,3 +87,13 @@ ExampleValue:
 | {Test:ExampleValue.Section2} | %lce_configurator:Test:ExampleValue.Section2% | 20150811
 | {Test:ExampleValue.List:2} | %lce_configurator:Test:ExampleValue.List:2% | 2th
 | {Test_jsondata} | %lce_configurator_Test% | {"ExampleValue": {"Section3": true,"Section1": "Birthday","Section2": 20150811,"List": ["1th","2th","3th"]}}
+
+## Random Number Placeholder Description  
+**Format**: `%lce_random:[Range]:[EnableDecimal(true/false)]:[DecimalPlaces]%`  
+**Action**: Generate a random number  
+**Example**:   
+| Placeholder | Action |
+|:- |:- |
+| %lce_random:10-20% | Generate a random integer between 10 and 20 |
+| %lce_random:10-20:true% | Generate a random decimal between 10 and 20 |
+| %lce_random:10-20:true:2% | Generate a random decimal between 10 and 20, keeping 2 decimal places |
