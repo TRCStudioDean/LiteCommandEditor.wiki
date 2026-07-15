@@ -15,6 +15,7 @@ If you want to use the built-in placeholder replacement function of this plugin 
 - [**Arithmetic Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Arithmetic-Placeholder)
 - [**Colourless Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Colourless-Placeholder)
 - [**PAPI Parse Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#PAPI-Parse-Placeholder)
+- [**Random Number Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Random-Number-Placeholder)
 - [**Raw Content Placeholder**](https://github.com/TRCStudioDean/LiteCommandEditor/wiki/Built-in-Placeholder-Document#Raw-Content-Placeholder)
 
 ## Configurator Placeholder
@@ -98,6 +99,20 @@ Command-Executor:
     'Example1':
         Messages:
         - '{papi:Notch:%player_name%}' # Resolve placeholder %playr_name% as player Notch
+```
+
+## Random Number Placeholder  
+**Format**: `{random:[Range]:[EnableDecimal(true/false)]:[DecimalPlaces]}`  
+**Action**: Generate a random number  
+**Notice**: If the range is specified incorrectly, the placeholder will not be replaced  
+**Example**:  
+```
+Command-Executor:
+    'Example1':
+        Messages:
+        - '{random:10-20}' # Generate a random integer between 10 and 20
+        - '{random:10-20:true}' # Generate a random decimal between 10 and 20
+        - '{random:10-20:true:2}' # Generate a random decimal between 10 and 20, keeping 2 decimal places
 ```
 
 ## Raw Content Placeholder 
